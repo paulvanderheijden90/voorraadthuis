@@ -699,7 +699,7 @@
    "fabrikant": "",
    "prijs": "€ 0,50 per 10",
    "link": "",
-   "status": "",
+   "status": "binnen",
    "besteld": "",
    "verwacht": "",
    "geleverd": "",
@@ -905,35 +905,6 @@
      "link": "https://www.tinytronics.nl/en/components/leds/leds/yellow-led-3mm-diffused",
      "tip": "Misschien zitten ze in je elektronica-set",
      "r": 21
-    },
-    {
-     "naam": "Schroef 3 × 8 mm",
-     "n": 4,
-     "plek": "Print in het kastje",
-     "c": "",
-     "r": 22
-    },
-    {
-     "naam": "Schroef 3 × 12 mm, verzonken",
-     "n": 18,
-     "plek": "16 voor de achterplaten, 2 voor het deksel",
-     "c": "",
-     "r": 23
-    },
-    {
-     "naam": "Schroef 4 mm",
-     "n": 6,
-     "plek": "4 voor het kastje, 2 voor de lichtkrant",
-     "c": "",
-     "r": 24
-    },
-    {
-     "naam": "Helder plexiglas 24 × 19 mm",
-     "n": 1,
-     "plek": "Venster in het deksel",
-     "c": "",
-     "optie": true,
-     "r": 25
     }
    ],
    "beelden": [
@@ -1132,7 +1103,7 @@
      "naam": "Jumper 2,54 mm",
      "n": 1,
      "plek": "JP1",
-     "c": "",
+     "c": 34,
      "winkel": "TinyTronics",
      "prijs": "€ 0,50 per 10",
      "link": "https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/pin-headers/female/2p-jumper-met-inkeping-10-stuks",
@@ -1148,14 +1119,6 @@
      "link": "https://www.tinytronics.nl/en/components/leds/leds/yellow-led-3mm-diffused",
      "tip": "Misschien zitten ze in je elektronica-set",
      "r": 24
-    },
-    {
-     "naam": "Plexiglas rood, 920 × 61 × 4 mm",
-     "n": 1,
-     "plek": "Voorkant",
-     "c": "",
-     "tip": "Meet de opening na voordat je bestelt",
-     "r": 25
     },
     {
      "naam": "OLED-scherm 0,96 inch (SSD1306)",
@@ -1405,7 +1368,7 @@
      "naam": "Jumper 2,54 mm",
      "n": 2,
      "plek": "JP1, JP2",
-     "c": "",
+     "c": 34,
      "winkel": "TinyTronics",
      "prijs": "€ 0,50 per 10",
      "link": "https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/pin-headers/female/2p-jumper-met-inkeping-10-stuks",
@@ -1489,35 +1452,6 @@
      "plek": "Speakers",
      "c": "",
      "r": 36
-    },
-    {
-     "naam": "Schroef M3 × 10, verzonken",
-     "n": 4,
-     "plek": "Deksel",
-     "c": "",
-     "r": 37
-    },
-    {
-     "naam": "Schroef M3 × 8",
-     "n": 4,
-     "plek": "Print",
-     "c": "",
-     "r": 38
-    },
-    {
-     "naam": "Tie-wrap 2,5 mm breed",
-     "n": 2,
-     "plek": "Kastje",
-     "c": "",
-     "r": 39
-    },
-    {
-     "naam": "Dubbelzijdig schuimtape",
-     "n": 1,
-     "plek": "PCM5102",
-     "c": "",
-     "tip": "Een stukje",
-     "r": 40
     },
     {
      "naam": "Aardlusfilter 3,5 mm",
@@ -1628,7 +1562,7 @@
      "naam": "Jumper 2,54 mm",
      "n": 2,
      "plek": "J1, J2",
-     "c": "",
+     "c": 34,
      "winkel": "TinyTronics",
      "prijs": "€ 0,50 per 10",
      "link": "https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/pin-headers/female/2p-jumper-met-inkeping-10-stuks",
