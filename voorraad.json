@@ -353,7 +353,7 @@
    "categorie": "Sensor",
    "doos": "",
    "plek": "",
-   "aantal": "",
+   "aantal": 50,
    "minimum": "",
    "leverancier": "AliExpress",
    "bestelnummer": "",
@@ -362,7 +362,7 @@
    "link": "",
    "omschrijving": "Touch Switch Module, digitale capacitieve aanraaksensor (jog). Aansluitingen: GND, VCC, IO.",
    "notitie": "",
-   "gewijzigd": "2026-12-24T08:14:18.000Z"
+   "gewijzigd": "2026-12-24T08:14:47.000Z"
   }
  ],
  "dozen": []
