@@ -1,6 +1,6 @@
 {
  "versie": 1,
- "volgendeC": 22,
+ "volgendeC": 24,
  "volgendeD": 1,
  "componenten": [
   {
@@ -401,6 +401,44 @@
    "omschrijving": "2.54mm single row pin female header, vrouwelijke pinheader. Winkel: TriArk Electronic Components Store.",
    "notitie": "Besteld op 22 dec 2026, verwacht 31 dec - 7 jan.",
    "gewijzigd": "2026-12-24T08:15:04.000Z"
+  },
+  {
+   "id": 22,
+   "k": "435c3ed4-8c9e-4fdb-9226-c826f3ffab1a",
+   "naam": "Male header 2x6 pins",
+   "type": "2x6P, 2,54 mm, dubbele rij",
+   "categorie": "Connector",
+   "doos": "",
+   "plek": "",
+   "aantal": 10,
+   "minimum": "",
+   "leverancier": "AliExpress",
+   "bestelnummer": "",
+   "fabrikant": "",
+   "prijs": "€ 0,27 (€ 2,74 per 10)",
+   "link": "",
+   "omschrijving": "2.54mm double row male pin header, mannelijke pinheader. Winkel: TZW Choice Store.",
+   "notitie": "Besteld op 22 dec 2026, verwacht 4 - 7 jan.",
+   "gewijzigd": "2026-12-24T08:15:23.000Z"
+  },
+  {
+   "id": 23,
+   "k": "f1a436e5-0e16-4160-a74d-07b3fbf1ef65",
+   "naam": "IC-voeten set, 66 stuks in doos",
+   "type": "DIP, verschillende maten",
+   "categorie": "Connector",
+   "doos": "",
+   "plek": "",
+   "aantal": 1,
+   "minimum": "",
+   "leverancier": "AliExpress",
+   "bestelnummer": "",
+   "fabrikant": "IBUW",
+   "prijs": "€ 5,91",
+   "link": "",
+   "omschrijving": "DIP IC sockets adapter, IC-voetjes assortiment met doos. Winkel: Electronic Components Specialty Store.",
+   "notitie": "Besteld op 22 dec 2026, verwacht 4 - 7 jan.",
+   "gewijzigd": "2026-12-24T08:15:23.000Z"
   }
  ],
  "dozen": []
