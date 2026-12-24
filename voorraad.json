@@ -1,6 +1,6 @@
 {
  "versie": 1,
- "volgendeC": 25,
+ "volgendeC": 28,
  "volgendeD": 1,
  "componenten": [
   {
@@ -458,6 +458,63 @@
    "omschrijving": "ESP32-C3 SuperMini Development Board met losse 2.4G antenne en kabeltje. Verpakt per 2 stuks.",
    "notitie": "",
    "gewijzigd": "2026-12-24T08:17:06.000Z"
+  },
+  {
+   "id": 25,
+   "k": "305bfb79-8455-408a-bdc5-edac4d48f620",
+   "naam": "ESP32-C3 SuperMini",
+   "type": "ESP32-C3, wifi en Bluetooth, USB-C",
+   "categorie": "Microcontroller",
+   "doos": "",
+   "plek": "",
+   "aantal": 5,
+   "minimum": "",
+   "leverancier": "Amazon.nl",
+   "bestelnummer": "",
+   "fabrikant": "AYWHP",
+   "prijs": "€ 3,40 (€ 16,99 per 5)",
+   "link": "",
+   "omschrijving": "ESP32-C3 Development Board. Pinnen zitten er los bij, nog solderen.",
+   "notitie": "Geleverd op 22 dec 2026.",
+   "gewijzigd": "2026-12-24T08:17:39.000Z"
+  },
+  {
+   "id": 26,
+   "k": "5f02aaf8-43f8-4722-8e18-3e16b0ddd063",
+   "naam": "LDR 5516 lichtsensor",
+   "type": "5516",
+   "categorie": "Sensor",
+   "doos": "",
+   "plek": "",
+   "aantal": 100,
+   "minimum": "",
+   "leverancier": "Amazon.nl",
+   "bestelnummer": "",
+   "fabrikant": "DollaTek",
+   "prijs": "€ 0,07 (€ 6,99 per 100)",
+   "link": "",
+   "omschrijving": "Photoresistor, fotoweerstand, lichtgevoelige weerstand.",
+   "notitie": "Geleverd op 22 dec 2026.",
+   "gewijzigd": "2026-12-24T08:17:39.000Z"
+  },
+  {
+   "id": 27,
+   "k": "66c2d3ef-2cbf-477f-a594-36729f753c1b",
+   "naam": "ESP32-C3 met OLED-scherm",
+   "type": "ESP32-C3, klein OLED-scherm, USB-C",
+   "categorie": "Microcontroller",
+   "doos": "",
+   "plek": "",
+   "aantal": 2,
+   "minimum": "",
+   "leverancier": "Amazon.nl",
+   "bestelnummer": "",
+   "fabrikant": "AYWHP",
+   "prijs": "€ 5,49 (€ 10,98 per 2)",
+   "link": "",
+   "omschrijving": "ESP32-C3 Development Board met ingebouwd OLED display. Pinnen zitten er los bij, nog solderen.",
+   "notitie": "Geleverd op 22 dec 2026.",
+   "gewijzigd": "2026-12-24T08:17:39.000Z"
   }
  ],
  "dozen": []
