@@ -1,6 +1,6 @@
 {
  "versie": 1,
- "volgendeC": 30,
+ "volgendeC": 33,
  "volgendeD": 1,
  "componenten": [
   {
@@ -553,6 +553,63 @@
    "omschrijving": "Module thermocouple, temperatuursensor met schroefklem. Verkoper: OKALE.",
    "notitie": "Geleverd op 18 dec 2026.",
    "gewijzigd": "2026-12-24T08:18:29.000Z"
+  },
+  {
+   "id": 30,
+   "k": "ef0d11f8-ba17-439d-a730-451d8dc04900",
+   "naam": "DS3231 klokmodule (RTC)",
+   "type": "DS3231, met knoopcel",
+   "categorie": "Module",
+   "doos": "",
+   "plek": "",
+   "aantal": 3,
+   "minimum": "",
+   "leverancier": "Amazon.nl",
+   "bestelnummer": "",
+   "fabrikant": "APKLVSR",
+   "prijs": "€ 4,00 (€ 11,99 per 3)",
+   "link": "",
+   "omschrijving": "Real-time clock module, houdt de tijd bij zonder stroom.",
+   "notitie": "Geleverd op 17 dec 2026.",
+   "gewijzigd": "2026-12-24T08:18:59.000Z"
+  },
+  {
+   "id": 31,
+   "k": "173c8b00-0a64-45b1-8716-c62b61dcbbb0",
+   "naam": "Elektronica-onderdelen set in doos",
+   "type": "Gemengde set",
+   "categorie": "Kit",
+   "doos": "",
+   "plek": "",
+   "aantal": 1,
+   "minimum": "",
+   "leverancier": "Amazon.nl",
+   "bestelnummer": "",
+   "fabrikant": "",
+   "prijs": "€ 17,99",
+   "link": "",
+   "omschrijving": "Electronic Component Set, starterkit met onder andere weerstanden, leds, breadboard en draden. Verkoper: ZHIWANGXIN.",
+   "notitie": "Geleverd op 17 dec 2026.",
+   "gewijzigd": "2026-12-24T08:18:59.000Z"
+  },
+  {
+   "id": 32,
+   "k": "02a2c568-4c04-4a97-b92e-4bb377189f24",
+   "naam": "Dupont-connectorset, 680 stuks in doos",
+   "type": "2,54 mm",
+   "categorie": "Connector",
+   "doos": "",
+   "plek": "",
+   "aantal": 1,
+   "minimum": "",
+   "leverancier": "Amazon.nl",
+   "bestelnummer": "",
+   "fabrikant": "YIXISI",
+   "prijs": "€ 9,99",
+   "link": "",
+   "omschrijving": "680pcs 2.54mm pitch, behuizingen met male en female krimpcontacten (pins), pin headers.",
+   "notitie": "Geleverd op 17 dec 2026.",
+   "gewijzigd": "2026-12-24T08:18:59.000Z"
   }
  ],
  "dozen": []
