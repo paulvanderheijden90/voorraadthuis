@@ -1,6 +1,6 @@
 {
  "versie": 1,
- "volgendeC": 28,
+ "volgendeC": 30,
  "volgendeD": 1,
  "componenten": [
   {
@@ -315,16 +315,16 @@
    "categorie": "Voeding",
    "doos": "",
    "plek": "",
-   "aantal": "",
+   "aantal": 10,
    "minimum": "",
    "leverancier": "Amazon.nl",
    "bestelnummer": "",
    "fabrikant": "GERUI",
-   "prijs": "",
+   "prijs": "€ 0,81 (€ 8,09 per 10)",
    "link": "",
-   "omschrijving": "Spanningsregelaar (step-down) uit een pak van 10",
-   "notitie": "Voor de ESP32-projecten. Tel nog hoeveel er over zijn.",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "omschrijving": "DC-DC Buck Converter, spanningsregelaar (step-down). Pak van 10.",
+   "notitie": "Voor de ESP32-projecten. Geleverd op 18 dec 2026.",
+   "gewijzigd": "2026-12-24T08:18:29.000Z"
   },
   {
    "id": 18,
@@ -515,6 +515,44 @@
    "omschrijving": "ESP32-C3 Development Board met ingebouwd OLED display. Pinnen zitten er los bij, nog solderen.",
    "notitie": "Geleverd op 22 dec 2026.",
    "gewijzigd": "2026-12-24T08:17:39.000Z"
+  },
+  {
+   "id": 28,
+   "k": "75eab89b-5fdf-4649-9690-314ea72965a5",
+   "naam": "INA219 stroomsensor module",
+   "type": "CJMCU-219, INA219",
+   "categorie": "Sensor",
+   "doos": "",
+   "plek": "",
+   "aantal": 8,
+   "minimum": "",
+   "leverancier": "Amazon.nl",
+   "bestelnummer": "",
+   "fabrikant": "AYWHP",
+   "prijs": "€ 1,37 (€ 10,99 per 8)",
+   "link": "",
+   "omschrijving": "Meet stroom en spanning via I2C. Pinnen en schroefklem zitten er los bij, nog solderen.",
+   "notitie": "Geleverd op 18 dec 2026.",
+   "gewijzigd": "2026-12-24T08:18:29.000Z"
+  },
+  {
+   "id": 29,
+   "k": "74f34a97-c25c-4493-98cb-3f312a80d456",
+   "naam": "Thermokoppel-module",
+   "type": "MAX31855 (type nog nakijken op de chip)",
+   "categorie": "Sensor",
+   "doos": "",
+   "plek": "",
+   "aantal": 2,
+   "minimum": "",
+   "leverancier": "Amazon.nl",
+   "bestelnummer": "",
+   "fabrikant": "",
+   "prijs": "€ 11,80 (€ 23,59 per 2)",
+   "link": "",
+   "omschrijving": "Module thermocouple, temperatuursensor met schroefklem. Verkoper: OKALE.",
+   "notitie": "Geleverd op 18 dec 2026.",
+   "gewijzigd": "2026-12-24T08:18:29.000Z"
   }
  ],
  "dozen": []
