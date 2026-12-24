@@ -2,7 +2,7 @@
 
 Een website die laat zien welke componenten er zijn en waar ze liggen, met QR-labels voor componenten en dozen.
 
-De site staat op GitHub Pages: `https://<eigenaar>.github.io/<repo>/`. Alles zit in deze ene repo:
+De site staat op GitHub Pages: `https://paulvanderheijden90.github.io/voorraadthuis/`. Alles zit in deze ene repo:
 
 - Branch `main`: de website.
 - Branch `data`: `voorraad.json` met alle componenten en dozen. De site schrijft hier zelf naar. Elke wijziging is een commit, dus oude versies zijn terug te halen.

@@ -3,7 +3,7 @@
 
 const pages = location.hostname.match(/^(.+)\.github\.io$/);
 export const EIGENAAR = pages ? pages[1] : 'paulvanderheijden90';
-export const REPO = (pages && location.pathname.split('/')[1]) || 'voorraad';
+export const REPO = (pages && location.pathname.split('/')[1]) || 'voorraadthuis';
 export const SITE = `https://${EIGENAAR}.github.io/${REPO}/`;
 const TAK = 'data', BESTAND = 'voorraad.json';
 const API = `https://api.github.com/repos/${EIGENAAR}/${REPO}`;
