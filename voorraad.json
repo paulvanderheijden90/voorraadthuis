@@ -1,6 +1,6 @@
 {
  "versie": 1,
- "volgendeC": 20,
+ "volgendeC": 22,
  "volgendeD": 1,
  "componenten": [
   {
@@ -363,6 +363,44 @@
    "omschrijving": "Touch Switch Module, digitale capacitieve aanraaksensor (jog). Aansluitingen: GND, VCC, IO.",
    "notitie": "",
    "gewijzigd": "2026-12-24T08:14:47.000Z"
+  },
+  {
+   "id": 20,
+   "k": "3337c6a5-a3ac-482c-b562-3eca55f2af8f",
+   "naam": "Levelshifter SN74AHCT125N",
+   "type": "74AHCT125, DIP-14, 4 kanalen",
+   "categorie": "IC",
+   "doos": "",
+   "plek": "",
+   "aantal": 10,
+   "minimum": "",
+   "leverancier": "AliExpress",
+   "bestelnummer": "",
+   "fabrikant": "",
+   "prijs": "€ 0,44 (€ 4,39 per 10)",
+   "link": "",
+   "omschrijving": "SN74AHCT125N 74AHCT125N, level converter 3,3 V naar 5 V. Winkel: HANGGUO TECH Store.",
+   "notitie": "Besteld op 22 dec 2026, verwacht 30 dec - 6 jan.",
+   "gewijzigd": "2026-12-24T08:15:04.000Z"
+  },
+  {
+   "id": 21,
+   "k": "761ac4c4-0f24-447f-8a57-2d3cac55cfbb",
+   "naam": "Female header 8 pins",
+   "type": "1x8P, 2,54 mm, enkele rij",
+   "categorie": "Connector",
+   "doos": "",
+   "plek": "",
+   "aantal": 20,
+   "minimum": "",
+   "leverancier": "AliExpress",
+   "bestelnummer": "",
+   "fabrikant": "",
+   "prijs": "€ 0,14 (€ 2,70 per 20)",
+   "link": "",
+   "omschrijving": "2.54mm single row pin female header, vrouwelijke pinheader. Winkel: TriArk Electronic Components Store.",
+   "notitie": "Besteld op 22 dec 2026, verwacht 31 dec - 7 jan.",
+   "gewijzigd": "2026-12-24T08:15:04.000Z"
   }
  ],
  "dozen": []
