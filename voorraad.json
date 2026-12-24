@@ -1,6 +1,6 @@
 {
  "versie": 1,
- "volgendeC": 18,
+ "volgendeC": 19,
  "volgendeD": 1,
  "componenten": [
   {
@@ -325,6 +325,25 @@
    "omschrijving": "Spanningsregelaar (step-down) uit een pak van 10",
    "notitie": "Voor de ESP32-projecten. Tel nog hoeveel er over zijn.",
    "gewijzigd": "2026-12-24T08:11:51.000Z"
+  },
+  {
+   "id": 18,
+   "k": "7da45001-e466-4b4f-8fc0-85f7fc6863ea",
+   "naam": "Nano 3.0 USB-C (Arduino-compatibel)",
+   "type": "ATmega328, 16 MHz, CH340",
+   "categorie": "Microcontroller",
+   "doos": "",
+   "plek": "",
+   "aantal": 5,
+   "minimum": "",
+   "leverancier": "AliExpress",
+   "bestelnummer": "",
+   "fabrikant": "SAILBOT",
+   "prijs": "",
+   "link": "",
+   "omschrijving": "Nano 3.0 met bootloader, CH340 USB driver, Type-C. Pinnen zitten er los bij, nog solderen.",
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:13:41.000Z"
   }
  ],
  "dozen": []
