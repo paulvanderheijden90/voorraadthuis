@@ -1,6 +1,6 @@
 {
  "versie": 1,
- "volgendeC": 19,
+ "volgendeC": 20,
  "volgendeD": 1,
  "componenten": [
   {
@@ -344,6 +344,25 @@
    "omschrijving": "Nano 3.0 met bootloader, CH340 USB driver, Type-C. Pinnen zitten er los bij, nog solderen.",
    "notitie": "",
    "gewijzigd": "2026-12-24T08:13:41.000Z"
+  },
+  {
+   "id": 19,
+   "k": "95f4ecbb-a383-4f04-a1c0-fd9b8950c5e7",
+   "naam": "Touch-sensor module TTP223B",
+   "type": "TTP223B, 1 kanaal, capacitief",
+   "categorie": "Sensor",
+   "doos": "",
+   "plek": "",
+   "aantal": "",
+   "minimum": "",
+   "leverancier": "AliExpress",
+   "bestelnummer": "",
+   "fabrikant": "ICGOICIC",
+   "prijs": "",
+   "link": "",
+   "omschrijving": "Touch Switch Module, digitale capacitieve aanraaksensor (jog). Aansluitingen: GND, VCC, IO.",
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:14:18.000Z"
   }
  ],
  "dozen": []
