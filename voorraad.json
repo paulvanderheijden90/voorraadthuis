@@ -20,7 +20,8 @@
    "link": "https://www.tinytronics.nl/en/cables-and-connectors/connectors/pin-headers/male/40-pins-header-male",
    "omschrijving": "40 Pins header Male",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 2,
@@ -39,7 +40,8 @@
    "link": "",
    "omschrijving": "Solder Tip for ZD-30(C) and ZD-99 - Type C1-1. Model: SOLDTIP-C1-1",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 3,
@@ -58,7 +60,8 @@
    "link": "",
    "omschrijving": "Desoldering Wire - 3mm 1.5m. Model: DESOLDERWIRE3MM",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 4,
@@ -77,7 +80,8 @@
    "link": "",
    "omschrijving": "Premium Solder Wire 0.7mm - 100g - Lead-free. Model: BQ100G0.7MM-LF",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 5,
@@ -96,7 +100,8 @@
    "link": "https://www.tinytronics.nl/shop/nl/diversen/relais/relais-5v-250vac-10a",
    "omschrijving": "Songle SRD-05VDC-SL-C Relay 5V - 250VAC 10A",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 6,
@@ -115,7 +120,8 @@
    "link": "",
    "omschrijving": "Desoldering Pump, tinzuiger",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 7,
@@ -134,7 +140,8 @@
    "link": "https://www.tinytronics.nl/nl/componenten/condensatoren/aishi-elektrolytische-condensator-1000uf-25v-5-stuks",
    "omschrijving": "AISHI Electrolytic Capacitor - 1000uF 25V - 5 pieces",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 8,
@@ -153,7 +160,8 @@
    "link": "https://www.tinytronics.nl/nl/componenten/condensatoren/knscha-keramische-condensator-100nf-50v-10-stuks",
    "omschrijving": "KNSCHA Ceramic Capacitor - 100nF 50V - 10 pieces",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 9,
@@ -172,7 +180,8 @@
    "link": "https://www.tinytronics.nl/nl/componenten/diodes/diode-set-100-stuks",
    "omschrijving": "Diode Set - 100 pieces. Hier zitten onder andere de 1N5819 en 1N4007 in.",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 10,
@@ -191,7 +200,8 @@
    "link": "https://www.tinytronics.nl/en/components/resistors/resistors/10%CF%89-1m%CF%89-resistor-set",
    "omschrijving": "10Ω-1MΩ Resistor Set",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 11,
@@ -210,7 +220,8 @@
    "link": "https://www.tinytronics.nl/en/components/pnp-transistor-bc557",
    "omschrijving": "PNP Transistor BC557",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 12,
@@ -229,7 +240,8 @@
    "link": "https://www.tinytronics.nl/en/switches/transistors-and-mosfets/transistors/npn-transistor-ss8050",
    "omschrijving": "NPN Transistor SS8050",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 13,
@@ -248,7 +260,8 @@
    "link": "https://www.tinytronics.nl/en/cables-and-connectors/connectors/screw-terminals/3-pin-screw-terminal-block-connector-5.08mm-distance",
    "omschrijving": "3 Pin Screw Terminal Block Connector 5.08mm Distance",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 14,
@@ -267,7 +280,8 @@
    "link": "",
    "omschrijving": "Wire - Single core - Stranded (Flexible) - Ø2.15mm 0.5mm2 - Red - 1m. Model: WIRE2.15MM0.5MM2RED",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 15,
@@ -286,7 +300,8 @@
    "link": "",
    "omschrijving": "Wire - Single core - Stranded (Flexible) - Ø2.15mm 0.5mm2 - Black - 1m. Model: WIRE2.15MM0.5MM2BLACK",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 16,
@@ -305,7 +320,8 @@
    "link": "",
    "omschrijving": "DuPont Jumper wire Female-Female 50cm 10 wires. Model: DUPOFF50",
    "notitie": "Voor de ESP32-projecten",
-   "gewijzigd": "2026-12-24T08:11:51.000Z"
+   "gewijzigd": "2026-12-24T08:11:51.000Z",
+   "status": "nakijken"
   },
   {
    "id": 17,
@@ -323,8 +339,11 @@
    "prijs": "€ 0,81 (€ 8,09 per 10)",
    "link": "",
    "omschrijving": "DC-DC Buck Converter, spanningsregelaar (step-down). Pak van 10.",
-   "notitie": "Voor de ESP32-projecten. Geleverd op 18 dec 2026.",
-   "gewijzigd": "2026-12-24T08:18:29.000Z"
+   "notitie": "Voor de ESP32-projecten.",
+   "gewijzigd": "2026-12-24T08:18:29.000Z",
+   "status": "binnen",
+   "besteld": "2026-12-16",
+   "geleverd": "2026-12-18"
   },
   {
    "id": 18,
@@ -343,7 +362,8 @@
    "link": "",
    "omschrijving": "Nano 3.0 met bootloader, CH340 USB driver, Type-C. Pinnen zitten er los bij, nog solderen.",
    "notitie": "",
-   "gewijzigd": "2026-12-24T08:13:41.000Z"
+   "gewijzigd": "2026-12-24T08:13:41.000Z",
+   "status": "nakijken"
   },
   {
    "id": 19,
@@ -362,7 +382,8 @@
    "link": "",
    "omschrijving": "Touch Switch Module, digitale capacitieve aanraaksensor (jog). Aansluitingen: GND, VCC, IO.",
    "notitie": "",
-   "gewijzigd": "2026-12-24T08:14:47.000Z"
+   "gewijzigd": "2026-12-24T08:14:47.000Z",
+   "status": "nakijken"
   },
   {
    "id": 20,
@@ -380,8 +401,11 @@
    "prijs": "€ 0,44 (€ 4,39 per 10)",
    "link": "",
    "omschrijving": "SN74AHCT125N 74AHCT125N, level converter 3,3 V naar 5 V. Winkel: HANGGUO TECH Store.",
-   "notitie": "Besteld op 22 dec 2026, verwacht 30 dec - 6 jan.",
-   "gewijzigd": "2026-12-24T08:15:04.000Z"
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:15:04.000Z",
+   "status": "onderweg",
+   "besteld": "2026-12-22",
+   "verwacht": "30 dec - 6 jan"
   },
   {
    "id": 21,
@@ -399,8 +423,11 @@
    "prijs": "€ 0,14 (€ 2,70 per 20)",
    "link": "",
    "omschrijving": "2.54mm single row pin female header, vrouwelijke pinheader. Winkel: TriArk Electronic Components Store.",
-   "notitie": "Besteld op 22 dec 2026, verwacht 31 dec - 7 jan.",
-   "gewijzigd": "2026-12-24T08:15:04.000Z"
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:15:04.000Z",
+   "status": "onderweg",
+   "besteld": "2026-12-22",
+   "verwacht": "31 dec - 7 jan"
   },
   {
    "id": 22,
@@ -418,8 +445,11 @@
    "prijs": "€ 0,27 (€ 2,74 per 10)",
    "link": "",
    "omschrijving": "2.54mm double row male pin header, mannelijke pinheader. Winkel: TZW Choice Store.",
-   "notitie": "Besteld op 22 dec 2026, verwacht 4 - 7 jan.",
-   "gewijzigd": "2026-12-24T08:15:23.000Z"
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:15:23.000Z",
+   "status": "onderweg",
+   "besteld": "2026-12-22",
+   "verwacht": "4 - 7 jan"
   },
   {
    "id": 23,
@@ -437,8 +467,11 @@
    "prijs": "€ 5,91",
    "link": "",
    "omschrijving": "DIP IC sockets adapter, IC-voetjes assortiment met doos. Winkel: Electronic Components Specialty Store.",
-   "notitie": "Besteld op 22 dec 2026, verwacht 4 - 7 jan.",
-   "gewijzigd": "2026-12-24T08:15:23.000Z"
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:15:23.000Z",
+   "status": "onderweg",
+   "besteld": "2026-12-22",
+   "verwacht": "4 - 7 jan"
   },
   {
    "id": 24,
@@ -457,7 +490,8 @@
    "link": "",
    "omschrijving": "ESP32-C3 SuperMini Development Board met losse 2.4G antenne en kabeltje. Verpakt per 2 stuks.",
    "notitie": "",
-   "gewijzigd": "2026-12-24T08:17:06.000Z"
+   "gewijzigd": "2026-12-24T08:17:06.000Z",
+   "status": "nakijken"
   },
   {
    "id": 25,
@@ -475,8 +509,10 @@
    "prijs": "€ 3,40 (€ 16,99 per 5)",
    "link": "",
    "omschrijving": "ESP32-C3 Development Board. Pinnen zitten er los bij, nog solderen.",
-   "notitie": "Geleverd op 22 dec 2026.",
-   "gewijzigd": "2026-12-24T08:17:39.000Z"
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:17:39.000Z",
+   "status": "binnen",
+   "geleverd": "2026-12-22"
   },
   {
    "id": 26,
@@ -494,8 +530,10 @@
    "prijs": "€ 0,07 (€ 6,99 per 100)",
    "link": "",
    "omschrijving": "Photoresistor, fotoweerstand, lichtgevoelige weerstand.",
-   "notitie": "Geleverd op 22 dec 2026.",
-   "gewijzigd": "2026-12-24T08:17:39.000Z"
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:17:39.000Z",
+   "status": "binnen",
+   "geleverd": "2026-12-22"
   },
   {
    "id": 27,
@@ -513,8 +551,10 @@
    "prijs": "€ 5,49 (€ 10,98 per 2)",
    "link": "",
    "omschrijving": "ESP32-C3 Development Board met ingebouwd OLED display. Pinnen zitten er los bij, nog solderen.",
-   "notitie": "Geleverd op 22 dec 2026.",
-   "gewijzigd": "2026-12-24T08:17:39.000Z"
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:17:39.000Z",
+   "status": "binnen",
+   "geleverd": "2026-12-22"
   },
   {
    "id": 28,
@@ -532,8 +572,11 @@
    "prijs": "€ 1,37 (€ 10,99 per 8)",
    "link": "",
    "omschrijving": "Meet stroom en spanning via I2C. Pinnen en schroefklem zitten er los bij, nog solderen.",
-   "notitie": "Geleverd op 18 dec 2026.",
-   "gewijzigd": "2026-12-24T08:18:29.000Z"
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:18:29.000Z",
+   "status": "binnen",
+   "besteld": "2026-12-16",
+   "geleverd": "2026-12-18"
   },
   {
    "id": 29,
@@ -551,8 +594,11 @@
    "prijs": "€ 11,80 (€ 23,59 per 2)",
    "link": "",
    "omschrijving": "Module thermocouple, temperatuursensor met schroefklem. Verkoper: OKALE.",
-   "notitie": "Geleverd op 18 dec 2026.",
-   "gewijzigd": "2026-12-24T08:18:29.000Z"
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:18:29.000Z",
+   "status": "binnen",
+   "besteld": "2026-12-16",
+   "geleverd": "2026-12-18"
   },
   {
    "id": 30,
@@ -570,8 +616,10 @@
    "prijs": "€ 4,00 (€ 11,99 per 3)",
    "link": "",
    "omschrijving": "Real-time clock module, houdt de tijd bij zonder stroom.",
-   "notitie": "Geleverd op 17 dec 2026.",
-   "gewijzigd": "2026-12-24T08:18:59.000Z"
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:18:59.000Z",
+   "status": "binnen",
+   "geleverd": "2026-12-17"
   },
   {
    "id": 31,
@@ -589,8 +637,10 @@
    "prijs": "€ 17,99",
    "link": "",
    "omschrijving": "Electronic Component Set, starterkit met onder andere weerstanden, leds, breadboard en draden. Verkoper: ZHIWANGXIN.",
-   "notitie": "Geleverd op 17 dec 2026.",
-   "gewijzigd": "2026-12-24T08:18:59.000Z"
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:18:59.000Z",
+   "status": "binnen",
+   "geleverd": "2026-12-17"
   },
   {
    "id": 32,
@@ -608,8 +658,10 @@
    "prijs": "€ 9,99",
    "link": "",
    "omschrijving": "680pcs 2.54mm pitch, behuizingen met male en female krimpcontacten (pins), pin headers.",
-   "notitie": "Geleverd op 17 dec 2026.",
-   "gewijzigd": "2026-12-24T08:18:59.000Z"
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:18:59.000Z",
+   "status": "binnen",
+   "geleverd": "2026-12-17"
   },
   {
    "id": 33,
@@ -627,9 +679,930 @@
    "prijs": "",
    "link": "",
    "omschrijving": "Pro Micro Development Board, Type-C, kan zich als USB-toetsenbord of muis voordoen. Verpakt per 3. Pinnen zitten er los bij, nog solderen.",
-   "notitie": "Gekocht op 29 nov 2026.",
-   "gewijzigd": "2026-12-24T08:19:34.000Z"
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:19:34.000Z",
+   "status": "nakijken",
+   "besteld": "2026-11-29"
   }
  ],
- "dozen": []
+ "dozen": [],
+ "projecten": [
+  {
+   "id": "lichtkrant-klein",
+   "naam": "Lichtkrant Klein",
+   "kort": "MAX7219-modules op een ESP32-C3",
+   "uitleg": "Kleine lichtkrant met 3 MAX7219-modules, een relais, een lichtsensor en 2 leds. Print v3, 100 × 72 mm.",
+   "beeldtitel": "De printplaat",
+   "regels": [
+    {
+     "naam": "ESP32-C3 met 0,42 inch OLED",
+     "n": 1,
+     "plek": "ESP32-C3",
+     "c": 27,
+     "r": 1
+    },
+    {
+     "naam": "Relais 5 V SRD-05VDC-SL-C",
+     "n": 1,
+     "plek": "K1",
+     "c": 5,
+     "r": 2
+    },
+    {
+     "naam": "Schroefklem 3-polig 5,08 mm",
+     "n": 1,
+     "plek": "Bij het relais",
+     "c": 13,
+     "r": 3
+    },
+    {
+     "naam": "Transistor BC557 (PNP)",
+     "n": 1,
+     "plek": "Q1",
+     "c": 11,
+     "r": 4
+    },
+    {
+     "naam": "Transistor SS8050 (NPN)",
+     "n": 1,
+     "plek": "Q2",
+     "c": 12,
+     "tip": "Op de print staat BC337. Soldeer de SS8050 andersom dan getekend",
+     "r": 5
+    },
+    {
+     "naam": "Diode 1N5819",
+     "n": 1,
+     "plek": "D1",
+     "c": 9,
+     "set": true,
+     "r": 6
+    },
+    {
+     "naam": "Diode 1N4007",
+     "n": 1,
+     "plek": "D2",
+     "c": 9,
+     "set": true,
+     "r": 7
+    },
+    {
+     "naam": "Weerstand 220 Ω",
+     "n": 2,
+     "plek": "R1, R2",
+     "c": 10,
+     "set": true,
+     "r": 8
+    },
+    {
+     "naam": "Weerstand 1 kΩ",
+     "n": 1,
+     "plek": "R6",
+     "c": 10,
+     "set": true,
+     "r": 9
+    },
+    {
+     "naam": "Weerstand 4,7 kΩ",
+     "n": 1,
+     "plek": "R4",
+     "c": 10,
+     "set": true,
+     "r": 10
+    },
+    {
+     "naam": "Weerstand 10 kΩ",
+     "n": 3,
+     "plek": "R3, R5, R7",
+     "c": 10,
+     "set": true,
+     "r": 11
+    },
+    {
+     "naam": "Elco 1000 µF",
+     "n": 1,
+     "plek": "C1",
+     "c": 7,
+     "per": 5,
+     "r": 12
+    },
+    {
+     "naam": "Keramische condensator 100 nF",
+     "n": 1,
+     "plek": "C2",
+     "c": 8,
+     "per": 10,
+     "r": 13
+    },
+    {
+     "naam": "Female header 8 pins",
+     "n": 2,
+     "plek": "Voetjes van de ESP",
+     "c": 21,
+     "r": 14
+    },
+    {
+     "naam": "Male header 40 pins",
+     "n": 2,
+     "plek": "Alle pinnen, op maat breken",
+     "c": 1,
+     "r": 15
+    },
+    {
+     "naam": "LDR lichtsensor",
+     "n": 1,
+     "plek": "LDR",
+     "c": 26,
+     "r": 16
+    },
+    {
+     "naam": "Printplaat v3",
+     "n": 1,
+     "plek": "",
+     "c": "",
+     "winkel": "Aisler of JLCPCB",
+     "tip": "2 lagen, 1,6 mm dik",
+     "r": 17
+    },
+    {
+     "naam": "MAX7219-module 4-in-1 (FC-16)",
+     "n": 3,
+     "plek": "Het scherm, samen 12 blokjes",
+     "c": "",
+     "r": 18
+    },
+    {
+     "naam": "Voeding 5 V, minstens 3 A",
+     "n": 1,
+     "plek": "Strip IN",
+     "c": "",
+     "r": 19
+    },
+    {
+     "naam": "Jumper 2,54 mm",
+     "n": 1,
+     "plek": "JP1",
+     "c": "",
+     "winkel": "TinyTronics",
+     "prijs": "€ 0,50 per 10",
+     "link": "https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/pin-headers/female/2p-jumper-met-inkeping-10-stuks",
+     "r": 20
+    },
+    {
+     "naam": "Led 3 mm",
+     "n": 2,
+     "plek": "LED 1, LED 2",
+     "c": "",
+     "winkel": "TinyTronics",
+     "prijs": "€ 0,10 per stuk",
+     "link": "https://www.tinytronics.nl/en/components/leds/leds/yellow-led-3mm-diffused",
+     "tip": "Misschien zitten ze in je elektronica-set",
+     "r": 21
+    },
+    {
+     "naam": "Schroef 3 × 8 mm",
+     "n": 4,
+     "plek": "Print in het kastje",
+     "c": "",
+     "r": 22
+    },
+    {
+     "naam": "Schroef 3 × 12 mm, verzonken",
+     "n": 18,
+     "plek": "16 voor de achterplaten, 2 voor het deksel",
+     "c": "",
+     "r": 23
+    },
+    {
+     "naam": "Schroef 4 mm",
+     "n": 6,
+     "plek": "4 voor het kastje, 2 voor de lichtkrant",
+     "c": "",
+     "r": 24
+    },
+    {
+     "naam": "Helder plexiglas 24 × 19 mm",
+     "n": 1,
+     "plek": "Venster in het deksel",
+     "c": "",
+     "optie": true,
+     "r": 25
+    }
+   ],
+   "beelden": [
+    {
+     "naam": "Voorkant",
+     "src": "projecten/klein-voor.png",
+     "b": 1400,
+     "h": 977
+    },
+    {
+     "naam": "Achterkant",
+     "src": "projecten/klein-achter.png",
+     "b": 1400,
+     "h": 996
+    }
+   ]
+  },
+  {
+   "id": "lichtkrant-groot",
+   "naam": "Lichtkrant Groot",
+   "kort": "Ledprints TS-A20666 op een ESP32-C3",
+   "uitleg": "Grote lichtkrant met 4 ledprints, een relais, een lichtsensor en 2 leds. Print v1, 112 × 72 mm.",
+   "beeldtitel": "De printplaat",
+   "regels": [
+    {
+     "naam": "ESP32-C3 SuperMini",
+     "n": 1,
+     "plek": "Plek B, voetjes J12 en J13",
+     "c": 25,
+     "r": 1
+    },
+    {
+     "naam": "Levelshifter 74AHCT125 (DIP-14)",
+     "n": 1,
+     "plek": "U1",
+     "c": 20,
+     "r": 2
+    },
+    {
+     "naam": "IC-voet 14 pins",
+     "n": 1,
+     "plek": "Voet van U1",
+     "c": 23,
+     "set": true,
+     "r": 3
+    },
+    {
+     "naam": "Relais 5 V SRD-05VDC-SL-C",
+     "n": 1,
+     "plek": "K1",
+     "c": 5,
+     "r": 4
+    },
+    {
+     "naam": "Schroefklem 3-polig 5,08 mm",
+     "n": 1,
+     "plek": "J4",
+     "c": 13,
+     "r": 5
+    },
+    {
+     "naam": "Transistor BC557 (PNP)",
+     "n": 1,
+     "plek": "Q1",
+     "c": 11,
+     "r": 6
+    },
+    {
+     "naam": "Transistor SS8050 (NPN)",
+     "n": 1,
+     "plek": "Q2",
+     "c": 12,
+     "r": 7
+    },
+    {
+     "naam": "Diode 1N5819",
+     "n": 1,
+     "plek": "D1",
+     "c": 9,
+     "set": true,
+     "r": 8
+    },
+    {
+     "naam": "Diode 1N4007",
+     "n": 1,
+     "plek": "D2",
+     "c": 9,
+     "set": true,
+     "r": 9
+    },
+    {
+     "naam": "Weerstand 100 Ω",
+     "n": 3,
+     "plek": "R11, R12, R13",
+     "c": 10,
+     "set": true,
+     "r": 10
+    },
+    {
+     "naam": "Weerstand 220 Ω",
+     "n": 2,
+     "plek": "R1, R2",
+     "c": 10,
+     "set": true,
+     "r": 11
+    },
+    {
+     "naam": "Weerstand 1 kΩ",
+     "n": 3,
+     "plek": "R6, R14, R15",
+     "c": 10,
+     "set": true,
+     "r": 12
+    },
+    {
+     "naam": "Weerstand 4,7 kΩ",
+     "n": 1,
+     "plek": "R4",
+     "c": 10,
+     "set": true,
+     "r": 13
+    },
+    {
+     "naam": "Weerstand 10 kΩ",
+     "n": 7,
+     "plek": "R3, R5, R7, R8, R9, R16, R17",
+     "c": 10,
+     "set": true,
+     "r": 14
+    },
+    {
+     "naam": "Elco 1000 µF 25 V",
+     "n": 1,
+     "plek": "C1",
+     "c": 7,
+     "per": 5,
+     "r": 15
+    },
+    {
+     "naam": "Keramische condensator 100 nF",
+     "n": 2,
+     "plek": "C2, C3",
+     "c": 8,
+     "per": 10,
+     "r": 16
+    },
+    {
+     "naam": "Female header 8 pins",
+     "n": 2,
+     "plek": "Voetjes van de ESP",
+     "c": 21,
+     "r": 17
+    },
+    {
+     "naam": "Male header 40 pins",
+     "n": 2,
+     "plek": "Alle pinnen, op maat breken",
+     "c": 1,
+     "r": 18
+    },
+    {
+     "naam": "LDR lichtsensor",
+     "n": 1,
+     "plek": "LDR",
+     "c": 26,
+     "r": 19
+    },
+    {
+     "naam": "Printplaat v1",
+     "n": 1,
+     "plek": "",
+     "c": "",
+     "winkel": "Aisler of JLCPCB",
+     "tip": "2 lagen, 1,6 mm dik, 35 µm koper",
+     "r": 20
+    },
+    {
+     "naam": "Ledprint TS-A20666",
+     "n": 4,
+     "plek": "P1 t/m P4",
+     "c": "",
+     "tip": "Kijk na hoeveel je er al hebt",
+     "r": 21
+    },
+    {
+     "naam": "Voeding 5 V 10 A, Mean Well LRS-50-5",
+     "n": 1,
+     "plek": "Strip IN",
+     "c": "",
+     "winkel": "TinyTronics",
+     "prijs": "€ 19,25",
+     "link": "https://www.tinytronics.nl/nl/power/voedingen/5v/mean-well-voeding-5v-10a-switching-power-supply-lrs-50-5",
+     "r": 22
+    },
+    {
+     "naam": "Jumper 2,54 mm",
+     "n": 1,
+     "plek": "JP1",
+     "c": "",
+     "winkel": "TinyTronics",
+     "prijs": "€ 0,50 per 10",
+     "link": "https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/pin-headers/female/2p-jumper-met-inkeping-10-stuks",
+     "r": 23
+    },
+    {
+     "naam": "Led 3 mm, rood of geel",
+     "n": 2,
+     "plek": "LED 1, LED 2",
+     "c": "",
+     "winkel": "TinyTronics",
+     "prijs": "€ 0,10 per stuk",
+     "link": "https://www.tinytronics.nl/en/components/leds/leds/yellow-led-3mm-diffused",
+     "tip": "Misschien zitten ze in je elektronica-set",
+     "r": 24
+    },
+    {
+     "naam": "Plexiglas rood, 920 × 61 × 4 mm",
+     "n": 1,
+     "plek": "Voorkant",
+     "c": "",
+     "tip": "Meet de opening na voordat je bestelt",
+     "r": 25
+    },
+    {
+     "naam": "OLED-scherm 0,96 inch (SSD1306)",
+     "n": 1,
+     "plek": "OLED EXTERN",
+     "c": "",
+     "optie": true,
+     "winkel": "TinyTronics",
+     "link": "https://www.tinytronics.nl/nl/displays/oled/0.96-inch-oled-display-128*64-pixels-wit-i2c",
+     "r": 26
+    }
+   ],
+   "beelden": [
+    {
+     "naam": "Voorkant",
+     "src": "projecten/groot-voor.png",
+     "b": 1400,
+     "h": 882
+    },
+    {
+     "naam": "Achterkant",
+     "src": "projecten/groot-achter.png",
+     "b": 1400,
+     "h": 900
+    }
+   ]
+  },
+  {
+   "id": "spreker",
+   "naam": "Spreker",
+   "kort": "Leest meldingen voor over 4 speakers",
+   "uitleg": "Spreker met een ESP32-C3, een PCM5102-geluidsmodule en een 12 V-versterker. Print v4, 103,5 × 60 mm.",
+   "beeldtitel": "De printplaat",
+   "regels": [
+    {
+     "naam": "ESP32-C3 SuperMini",
+     "n": 1,
+     "plek": "Plek B, voetjes J12 en J13",
+     "c": 25,
+     "r": 1
+    },
+    {
+     "naam": "Buck-module 5 V 3 A",
+     "n": 1,
+     "plek": "U1",
+     "c": 17,
+     "tip": "Eerst op 5,0 V afstellen, dan pas JP2 erin",
+     "r": 2
+    },
+    {
+     "naam": "Transistor BC557 (PNP)",
+     "n": 1,
+     "plek": "Q1",
+     "c": 11,
+     "r": 3
+    },
+    {
+     "naam": "Transistor SS8050 (NPN)",
+     "n": 1,
+     "plek": "Q2",
+     "c": 12,
+     "r": 4
+    },
+    {
+     "naam": "Diode 1N5819",
+     "n": 2,
+     "plek": "D1, D2",
+     "c": 9,
+     "set": true,
+     "r": 5
+    },
+    {
+     "naam": "Weerstand 220 Ω",
+     "n": 2,
+     "plek": "R1, R3",
+     "c": 10,
+     "set": true,
+     "r": 6
+    },
+    {
+     "naam": "Weerstand 1 kΩ",
+     "n": 3,
+     "plek": "R4, R5, R10",
+     "c": 10,
+     "set": true,
+     "r": 7
+    },
+    {
+     "naam": "Weerstand 2,2 kΩ",
+     "n": 1,
+     "plek": "R14",
+     "c": 10,
+     "set": true,
+     "r": 8
+    },
+    {
+     "naam": "Weerstand 4,7 kΩ",
+     "n": 2,
+     "plek": "R8, R12",
+     "c": 10,
+     "set": true,
+     "r": 9
+    },
+    {
+     "naam": "Weerstand 10 kΩ",
+     "n": 5,
+     "plek": "R2, R6, R7, R9, R11",
+     "c": 10,
+     "set": true,
+     "r": 10
+    },
+    {
+     "naam": "Weerstand 47 kΩ",
+     "n": 1,
+     "plek": "R13",
+     "c": 10,
+     "set": true,
+     "r": 11
+    },
+    {
+     "naam": "Keramische condensator 100 nF",
+     "n": 1,
+     "plek": "C3",
+     "c": 8,
+     "per": 10,
+     "r": 12
+    },
+    {
+     "naam": "Female header 8 pins",
+     "n": 2,
+     "plek": "Voetjes van de ESP",
+     "c": 21,
+     "r": 13
+    },
+    {
+     "naam": "Male header 40 pins",
+     "n": 2,
+     "plek": "Alle pinnen, op maat breken",
+     "c": 1,
+     "r": 14
+    },
+    {
+     "naam": "LDR lichtsensor",
+     "n": 1,
+     "plek": "LDR",
+     "c": 26,
+     "r": 15
+    },
+    {
+     "naam": "Dupont-draad female",
+     "n": 8,
+     "plek": "Leds en LDR",
+     "c": 16,
+     "per": 10,
+     "r": 16
+    },
+    {
+     "naam": "Printplaat v4",
+     "n": 1,
+     "plek": "",
+     "c": "",
+     "winkel": "Aisler of JLCPCB",
+     "tip": "2 lagen, 1,6 mm dik, 35 µm koper",
+     "r": 17
+    },
+    {
+     "naam": "Versterker AK170, 12 V, 2 × 20 W",
+     "n": 1,
+     "plek": "",
+     "c": "",
+     "winkel": "Amazon.nl",
+     "prijs": "€ 12,05",
+     "link": "https://www.amazon.nl/-/en/Power-Amplifier-AK170-Resolution-Distortion/dp/B083M3NYYS",
+     "r": 18
+    },
+    {
+     "naam": "PCM5102-module, paars, 32 × 17 mm",
+     "n": 1,
+     "plek": "J4",
+     "c": "",
+     "winkel": "Amazon.nl, merk GERUI, per 3",
+     "tip": "Het blauwe bordje van 48 × 48 mm past niet",
+     "r": 19
+    },
+    {
+     "naam": "Speaker 8 Ω, 20 W",
+     "n": 4,
+     "plek": "",
+     "c": "",
+     "tip": "Vier gelijke",
+     "r": 20
+    },
+    {
+     "naam": "Voeding 12 V 5 A, plug 5,5 × 2,1 mm",
+     "n": 1,
+     "plek": "",
+     "c": "",
+     "winkel": "Otronic",
+     "prijs": "€ 11,95",
+     "link": "https://www.otronic.nl/nl/12v-5a-voeding-adapter.html",
+     "r": 21
+    },
+    {
+     "naam": "P-MOSFET IRF4905, TO-220",
+     "n": 1,
+     "plek": "Q3",
+     "c": "",
+     "winkel": "TinyTronics",
+     "prijs": "€ 1,50",
+     "link": "https://www.tinytronics.nl/en/components/mosfets-fets/irf4905pbf-p-channel-mosfet-55v-74a",
+     "r": 22
+    },
+    {
+     "naam": "Diode 1N5408, 3 A",
+     "n": 1,
+     "plek": "D3",
+     "c": "",
+     "r": 23
+    },
+    {
+     "naam": "Schroefklem 2-polig 5,08 mm",
+     "n": 2,
+     "plek": "J7, J11",
+     "c": "",
+     "winkel": "TinyTronics",
+     "prijs": "€ 0,75 per stuk",
+     "link": "https://www.tinytronics.nl/en/cables-and-connectors/connectors/screw-terminals/2-pin-screw-terminal-block-connector-5.08mm-distance",
+     "r": 24
+    },
+    {
+     "naam": "Elco 100 µF, 35 V",
+     "n": 2,
+     "plek": "C1, C2",
+     "c": "",
+     "tip": "Steek 2,5 mm, hoogstens 6,3 mm dik",
+     "r": 25
+    },
+    {
+     "naam": "Keramische condensator 1 µF, 50 V",
+     "n": 1,
+     "plek": "C4",
+     "c": "",
+     "tip": "Steek 5 mm",
+     "r": 26
+    },
+    {
+     "naam": "Jumper 2,54 mm",
+     "n": 2,
+     "plek": "JP1, JP2",
+     "c": "",
+     "winkel": "TinyTronics",
+     "prijs": "€ 0,50 per 10",
+     "link": "https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/pin-headers/female/2p-jumper-met-inkeping-10-stuks",
+     "r": 27
+    },
+    {
+     "naam": "Led 3 mm",
+     "n": 3,
+     "plek": "LED 1, LED 2, LED AMP",
+     "c": "",
+     "winkel": "TinyTronics",
+     "prijs": "€ 0,10 per stuk",
+     "link": "https://www.tinytronics.nl/en/components/leds/leds/yellow-led-3mm-diffused",
+     "tip": "Misschien zitten ze in je elektronica-set",
+     "r": 28
+    },
+    {
+     "naam": "DC-chassisdeel metaal 5,5 × 2,1 mm (DC-099)",
+     "n": 1,
+     "plek": "Kastje",
+     "c": "",
+     "winkel": "TinyTronics",
+     "prijs": "€ 0,75",
+     "link": "https://www.tinytronics.nl/en/cables-and-connectors/connectors/dc-jack",
+     "r": 29
+    },
+    {
+     "naam": "DC-plug 5,5 × 2,1 mm, male, met schroefklem",
+     "n": 1,
+     "plek": "Naar de versterker",
+     "c": "",
+     "winkel": "TinyTronics",
+     "prijs": "€ 1,00",
+     "link": "https://www.tinytronics.nl/en/cables-and-connectors/connectors/dc-jack",
+     "r": 30
+    },
+    {
+     "naam": "Zekeringhouder inbouw 5 × 20 mm, 10 A",
+     "n": 1,
+     "plek": "Kastje",
+     "c": "",
+     "winkel": "Bits & Parts",
+     "prijs": "€ 0,85",
+     "link": "https://www.bitsandparts.nl/Zekeringhouder-Inbouw-5x20mm-p118816",
+     "r": 31
+    },
+    {
+     "naam": "Glaszekering 5 × 20 mm, 5 A traag",
+     "n": 2,
+     "plek": "1 is reserve",
+     "c": "",
+     "r": 32
+    },
+    {
+     "naam": "Kabel 2 × 1,5 mm², rood en zwart",
+     "n": 2.5,
+     "plek": "Naar de versterker",
+     "c": "",
+     "eenheid": "m",
+     "r": 33
+    },
+    {
+     "naam": "Kabel 3,5 mm jack naar 2 × tulp, 3 m",
+     "n": 1,
+     "plek": "Audio",
+     "c": "",
+     "tip": "Afgeschermd",
+     "r": 34
+    },
+    {
+     "naam": "Speakerkabel 2 × 0,75 mm²",
+     "n": 1,
+     "plek": "Lengte zelf meten",
+     "c": "",
+     "tip": "Boven 10 m neem je 2 × 1,5 mm²",
+     "r": 35
+    },
+    {
+     "naam": "Lasklem 3-voudig (zoals Wago 221-413)",
+     "n": 4,
+     "plek": "Speakers",
+     "c": "",
+     "r": 36
+    },
+    {
+     "naam": "Schroef M3 × 10, verzonken",
+     "n": 4,
+     "plek": "Deksel",
+     "c": "",
+     "r": 37
+    },
+    {
+     "naam": "Schroef M3 × 8",
+     "n": 4,
+     "plek": "Print",
+     "c": "",
+     "r": 38
+    },
+    {
+     "naam": "Tie-wrap 2,5 mm breed",
+     "n": 2,
+     "plek": "Kastje",
+     "c": "",
+     "r": 39
+    },
+    {
+     "naam": "Dubbelzijdig schuimtape",
+     "n": 1,
+     "plek": "PCM5102",
+     "c": "",
+     "tip": "Een stukje",
+     "r": 40
+    },
+    {
+     "naam": "Aardlusfilter 3,5 mm",
+     "n": 1,
+     "plek": "Audio",
+     "c": "",
+     "optie": true,
+     "winkel": "DJ Stunter",
+     "prijs": "€ 14,95",
+     "link": "https://www.djstunter.nl/av-link-ground-loop-isolator-aardlus-filter-met-3-5mm-mini-jack-aansluitingen",
+     "tip": "Alleen als je brom hoort",
+     "r": 41
+    },
+    {
+     "naam": "OLED-scherm 0,96 inch (SSD1306)",
+     "n": 1,
+     "plek": "",
+     "c": "",
+     "optie": true,
+     "winkel": "TinyTronics",
+     "link": "https://www.tinytronics.nl/nl/displays/oled/0.96-inch-oled-display-128*64-pixels-wit-i2c",
+     "r": 42
+    }
+   ],
+   "beelden": [
+    {
+     "naam": "Voorkant",
+     "src": "projecten/spreker-voor.png",
+     "b": 1400,
+     "h": 807
+    },
+    {
+     "naam": "Achterkant",
+     "src": "projecten/spreker-achter.png",
+     "b": 1400,
+     "h": 829
+    }
+   ]
+  },
+  {
+   "id": "ademtemp",
+   "naam": "AdemTemp",
+   "kort": "Meetmodule voor temperatuur en accu",
+   "uitleg": "Meet elke seconde de temperatuur en de accuspanning, met een ESP32-C3 met OLED. Hier is nog geen printplaat voor ontworpen.",
+   "beeldtitel": "Het aansluitschema",
+   "beeldtip": "In dit schema is de startknop nog de BOOT-knop. In de nieuwste versie is dat een losse knop op GPIO 20.",
+   "regels": [
+    {
+     "naam": "ESP32-C3 met 0,42 inch OLED",
+     "n": 1,
+     "plek": "Het bord",
+     "c": 27,
+     "r": 1
+    },
+    {
+     "naam": "Thermokoppel-module MAX31855",
+     "n": 1,
+     "plek": "SPI",
+     "c": 29,
+     "tip": "Kijk na of er MAX31855 op de chip staat",
+     "r": 2
+    },
+    {
+     "naam": "DS3231 klokmodule (RTC)",
+     "n": 1,
+     "plek": "I2C",
+     "c": 30,
+     "r": 3
+    },
+    {
+     "naam": "INA219 stroomsensor module",
+     "n": 1,
+     "plek": "I2C, accu meten",
+     "c": 28,
+     "r": 4
+    },
+    {
+     "naam": "Weerstand 4,7 kΩ",
+     "n": 1,
+     "plek": "Tussen DQ en 3V3",
+     "c": 10,
+     "set": true,
+     "r": 5
+    },
+    {
+     "naam": "DS18B20 temperatuursensor",
+     "n": 1,
+     "plek": "GPIO 4",
+     "c": "",
+     "r": 6
+    },
+    {
+     "naam": "Thermokoppel type K",
+     "n": 1,
+     "plek": "T+ en T−",
+     "c": "",
+     "r": 7
+    },
+    {
+     "naam": "Drukknop",
+     "n": 1,
+     "plek": "Startknop, GPIO 20",
+     "c": "",
+     "tip": "Misschien zit er een in je elektronica-set",
+     "r": 8
+    },
+    {
+     "naam": "Jumper 2,54 mm",
+     "n": 2,
+     "plek": "J1, J2",
+     "c": "",
+     "winkel": "TinyTronics",
+     "prijs": "€ 0,50 per 10",
+     "link": "https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/pin-headers/female/2p-jumper-met-inkeping-10-stuks",
+     "r": 9
+    },
+    {
+     "naam": "Accu LiFePO4 12,8 V, 2 Ah",
+     "n": 1,
+     "plek": "",
+     "c": "",
+     "r": 10
+    }
+   ],
+   "beelden": [
+    {
+     "naam": "Aansluitschema",
+     "src": "projecten/ademtemp-schema.png",
+     "b": 1800,
+     "h": 1200
+    }
+   ]
+  }
+ ]
 }
