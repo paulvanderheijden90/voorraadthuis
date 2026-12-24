@@ -1,6 +1,6 @@
 {
  "versie": 1,
- "volgendeC": 24,
+ "volgendeC": 25,
  "volgendeD": 1,
  "componenten": [
   {
@@ -439,6 +439,25 @@
    "omschrijving": "DIP IC sockets adapter, IC-voetjes assortiment met doos. Winkel: Electronic Components Specialty Store.",
    "notitie": "Besteld op 22 dec 2026, verwacht 4 - 7 jan.",
    "gewijzigd": "2026-12-24T08:15:23.000Z"
+  },
+  {
+   "id": 24,
+   "k": "caec9434-9726-469d-a7fd-0164f6b0c83a",
+   "naam": "ESP32-C3 SuperMini met antenne",
+   "type": "ESP32-C3, wifi en Bluetooth 5.0, USB-C",
+   "categorie": "Microcontroller",
+   "doos": "",
+   "plek": "",
+   "aantal": 2,
+   "minimum": "",
+   "leverancier": "Amazon.nl",
+   "bestelnummer": "",
+   "fabrikant": "Stemedu",
+   "prijs": "",
+   "link": "",
+   "omschrijving": "ESP32-C3 SuperMini Development Board met losse 2.4G antenne en kabeltje. Verpakt per 2 stuks.",
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:17:06.000Z"
   }
  ],
  "dozen": []
