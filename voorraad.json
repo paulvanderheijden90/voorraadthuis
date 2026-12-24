@@ -1,6 +1,6 @@
 {
  "versie": 1,
- "volgendeC": 35,
+ "volgendeC": 36,
  "volgendeD": 1,
  "componenten": [
   {
@@ -706,6 +706,27 @@
    "omschrijving": "",
    "notitie": "",
    "gewijzigd": "2026-12-24T08:29:18.062Z"
+  },
+  {
+   "id": 35,
+   "k": "4e5161ca-78b1-486b-8a29-d5710b04929e",
+   "naam": "MAX7219-module 4-in-1 (FC-16)",
+   "type": "MAX7219, 32 × 8 leds",
+   "categorie": "Sensor",
+   "doos": "",
+   "plek": "",
+   "aantal": 3,
+   "minimum": "",
+   "leverancier": "Amazon.com",
+   "bestelnummer": "B0BXKKT72V",
+   "fabrikant": "DIYables",
+   "prijs": "ongeveer $ 7,99",
+   "link": "https://www.amazon.com/dp/B0BXKKT72V",
+   "omschrijving": "Ledscherm van 4 blokjes van 8 × 8 leds.",
+   "notitie": "",
+   "gewijzigd": "2026-12-24T08:29:53.000Z",
+   "status": "onderweg",
+   "geleverd": ""
   }
  ],
  "dozen": [],
@@ -851,7 +872,7 @@
      "naam": "MAX7219-module 4-in-1 (FC-16)",
      "n": 3,
      "plek": "Het scherm, samen 12 blokjes",
-     "c": "",
+     "c": 35,
      "r": 18,
      "winkel": "Amazon.com, merk DIYables",
      "prijs": "ongeveer $ 7,99 per stuk",
