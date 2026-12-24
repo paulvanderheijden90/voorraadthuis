@@ -7,7 +7,7 @@ h2{font-size:clamp(28px,4vw,38px)}h3{font-size:22px}p{margin:.5em 0 0;max-width:
 :focus-visible{outline:3px solid var(--yel);outline-offset:2px}main:focus{outline:0}[hidden]{display:none!important}
 
 header{background:var(--red);color:#fff;padding-top:max(8px,env(safe-area-inset-top))}
-nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{color:#fff;font-weight:600;text-decoration:none;padding:9px 0;min-height:44px;border-bottom:3px solid transparent}
+nav{display:flex;flex-wrap:wrap;gap:0 clamp(16px,3vw,22px)}nav a{color:#fff;font-weight:600;text-decoration:none;padding:9px 0;min-height:44px;border-bottom:3px solid transparent}
 nav a:hover{text-decoration:underline;text-underline-offset:5px}nav a[aria-current]{border-color:var(--yel)}
 #held h1{font-size:clamp(38px,7vw,64px);margin-top:clamp(14px,3vw,30px)}
 #zoekform{margin:14px 0 18px}#zoek{width:100%;max-width:720px;height:60px;border:0;border-radius:10px;padding:0 18px;font:500 20px Barlow,sans-serif;background:#fff;color:#241314;color-scheme:light}
@@ -49,6 +49,15 @@ input:not(#zoek),select,textarea{display:block;width:100%;margin-top:5px;min-hei
 .stap{display:flex;align-items:center;gap:6px}.stap output{min-width:1.8em;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
 .voorbeeld{position:sticky;top:16px}.strook{background:#fff;border:1px solid var(--line);margin-top:14px;max-height:62vh;overflow:auto}.strook canvas{display:block;width:100%;height:auto}.strook canvas+canvas{border-top:8px solid var(--line)}
 @media(max-width:800px){.labels{grid-template-columns:minmax(0,1fr)}.voorbeeld{position:static;order:-1;max-width:340px}}
+
+/* Projecten en besteld */
+.tabs{border-bottom:1px solid var(--line);margin-bottom:24px}.tabs a{padding:8px 0;min-height:44px;font-weight:600;color:var(--mut);text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px}.tabs a:hover{color:var(--ink)}.tabs a[aria-current]{color:var(--ink);border-color:var(--red)}
+.regels .eind .knop,.regels .eind button{margin-left:8px}
+.regels{list-style:none;margin:14px 0 0;padding:0}.regels li{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) 170px;gap:4px 24px;align-items:center;padding:13px 0;border-top:1px solid var(--line)}.regels li:last-child{border-bottom:1px solid var(--line)}
+.regels .naam a{color:inherit;text-decoration:none}.regels .naam a:hover{text-decoration:underline;text-underline-offset:4px}.regels .eind{text-align:right;font-variant-numeric:tabular-nums}.regels .knop,.regels button{font-size:16px;min-height:44px;padding:6px 14px}
+.grijs{background:var(--soft);border-radius:6px;padding:1px 9px;font-weight:600;font-size:15px;white-space:nowrap}
+.prints{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;margin-top:16px}.prints figure{margin:0}.prints img{display:block;width:100%;height:auto;border-radius:8px;background:#fff}.prints figcaption{font-weight:600;margin-bottom:8px}
+@media(max-width:620px){.regels li{grid-template-columns:minmax(0,1fr) auto}.regels li>:first-child{grid-column:1/-1}.regels .eind{grid-column:2}}
 
 #melding{position:fixed;inset:auto 16px max(18px,env(safe-area-inset-bottom));margin:auto;width:fit-content;max-width:calc(100% - 32px);background:#241314;color:#fff;border-radius:8px;padding:12px 18px;font-weight:600;box-shadow:0 4px 18px #0006}#melding:empty{display:none}
 #afdruk{display:none}

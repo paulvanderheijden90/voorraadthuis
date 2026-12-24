@@ -9,7 +9,7 @@ const TAK = 'data', BESTAND = 'voorraad.json';
 const API = `https://api.github.com/repos/${EIGENAAR}/${REPO}`;
 const SLEUTEL = `${REPO}:sleutel`, KOPIE = `${REPO}:kopie`;
 
-export const leeg = () => ({ versie: 1, volgendeC: 1, volgendeD: 1, componenten: [], dozen: [] });
+export const leeg = () => ({ versie: 1, volgendeC: 1, volgendeD: 1, componenten: [], dozen: [], projecten: [] });
 export const sleutel = () => localStorage.getItem(SLEUTEL) || '';
 export const zetSleutel = s => s ? localStorage.setItem(SLEUTEL, s) : localStorage.removeItem(SLEUTEL);
 export function kopie() { try { return JSON.parse(localStorage.getItem(KOPIE)); } catch { return null; } }

@@ -5,13 +5,19 @@ Een website die laat zien welke componenten er zijn en waar ze liggen, met QR-la
 De site staat op GitHub Pages: `https://paulvanderheijden90.github.io/voorraadthuis/`. Alles zit in deze ene repo:
 
 - Branch `main`: de website.
-- Branch `data`: `voorraad.json` met alle componenten en dozen. De site schrijft hier zelf naar. Elke wijziging is een commit, dus oude versies zijn terug te halen.
+- Branch `data`: `voorraad.json` met alle componenten, dozen en projecten. De site schrijft hier zelf naar. Elke wijziging is een commit, dus oude versies zijn terug te halen.
 
 Deze repo is openbaar, en de voorraad dus ook. Zet er geen persoonlijke gegevens in.
 
 ## Opslaan
 
 Kijken en zoeken kan iedereen. Om op te slaan heeft een apparaat één keer een GitHub-sleutel nodig. De stappen staan op de site bij Instellingen. Daar kun je ook je telefoon koppelen door een code te scannen. De sleutel blijft op het apparaat en komt niet in deze repo.
+
+## Projecten en bestellingen
+
+Bij Projecten heeft elk project een eigen tab: wat er uit de voorraad komt, wat nog besteld moet worden en onderaan de printplaat. Een nieuwe repo met een bestellijst krijgt ook een tab. Hoe dat gaat staat in [CLAUDE.md](CLAUDE.md).
+
+Bij Besteld staat wat onderweg is en wat binnen is.
 
 ## Labels
 

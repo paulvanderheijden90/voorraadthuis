@@ -16,9 +16,14 @@ const VELDEN = [
   ['fabrikant', 'Fabrikant', 'lijst', '', 1.2],
   ['prijs', 'Prijs per stuk', 'tekst', '', 0.8],
   ['link', 'Link', 'url', 'Productpagina of datasheet', 0.8],
+  ['status', 'Bestelling', 'status', '', 0],
+  ['besteld', 'Besteld op', 'datum', '', 0],
+  ['verwacht', 'Verwacht', 'tekst', 'Bijvoorbeeld 4 - 7 januari', 0],
+  ['geleverd', 'Geleverd op', 'datum', '', 0],
   ['omschrijving', 'Omschrijving', 'lang', '', 1],
   ['notitie', 'Notitie', 'lang', '', 1],
 ];
+const STATUS = { onderweg: 'Onderweg', nakijken: 'Nog nakijken of het binnen is', binnen: 'Binnen' };
 const $ = s => document.querySelector(s), inhoud = $('#inhoud'), zoekveld = $('#zoek');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const opNaam = (a, b) => a.naam.localeCompare(b.naam, 'nl', { numeric: true }) || a.id - b.id;
@@ -37,6 +42,10 @@ const plekVan = c => {
 };
 const heeftAantal = c => c.aantal !== '' && c.aantal != null;
 const bijnaOp = c => heeftAantal(c) && c.minimum !== '' && c.minimum != null && c.aantal <= c.minimum;
+const datum = d => /^\d{4}-\d\d-\d\d$/.test(d ?? '') ? new Date(`${d}T12:00`).toLocaleDateString('nl-NL', { day: 'numeric', month: 'short', year: 'numeric' }) : d ?? '';
+const project = id => data.projecten.find(p => p.id === id);
+const projectenVan = id => data.projecten.filter(p => p.regels.some(r => r.c === id));
+const onderweg = c => c.status === 'onderweg' ? '<span class="geel">Onderweg</span> ' : '';
 const inDoos = id => data.componenten.filter(c => c.doos === id).sort(opNaam);
 
 let meldTimer;
@@ -44,7 +53,7 @@ function meld(t, lang) { clearTimeout(meldTimer); $('#melding').textContent = t;
 
 // ---------- onderdelen ----------
 const rijC = c => `<li><a href="#c${c.id}"><span><span class="naam">${esc(c.naam)}</span><span class="sub">${esc([c.type, c.leverancier].filter(Boolean).join(', '))}</span></span>
-<span class="plek">${esc(plekVan(c))}</span><span class="aantal">${bijnaOp(c) ? '<span class="geel">Bijna op</span> ' : ''}${heeftAantal(c) ? `${c.aantal}×` : ''}</span></a></li>`;
+<span class="plek">${esc(plekVan(c))}</span><span class="aantal">${onderweg(c) || (bijnaOp(c) ? '<span class="geel">Bijna op</span> ' : '')}${heeftAantal(c) ? `${c.aantal}×` : ''}</span></a></li>`;
 const rijD = d => { const n = inDoos(d.id).length; return `<li><a href="#d${d.id}"><span><span class="naam">Doos ${d.id}</span><span class="sub">${esc(d.naam)}</span></span>
 <span class="plek">${esc(d.locatie || 'Nog geen locatie')}</span><span class="aantal">${n} ${n === 1 ? 'soort' : 'soorten'}</span></a></li>`; };
 const lijst = r => `<ul class="lijst">${r.join('')}</ul>`;
@@ -59,7 +68,7 @@ function zoekIndex() {
     ...data.componenten.map(c => {
       const d = doos(c.doos);
       return maakIndex({ c }, [...VELDEN.filter(v => v[4]).map(([k, , , , g]) => [c[k], g]),
-        [`c${c.id}`, 1], [d && `doos ${d.id} d${d.id} ${d.naam} ${d.locatie}`, 1.2], [d?.notitie, 0.7]]);
+        [`c${c.id}`, 1], [d && `doos ${d.id} d${d.id} ${d.naam} ${d.locatie}`, 1.2], [d?.notitie, 0.7], [projectenVan(c.id).map(p => p.naam).join(' '), 0.8], [c.status === 'onderweg' ? 'onderweg besteld' : '', 0.8]]);
     }),
     ...data.dozen.map(d => maakIndex({ d }, [[`doos ${d.id} d${d.id}`, 2.5], [d.naam, 2.5], [d.locatie, 1.5], [d.notitie, 1]])),
   ];
@@ -105,10 +114,12 @@ function paginaC(id) {
   const c = comp(id);
   if (!c) return weg('Component', id);
   const d = doos(c.doos), rijen = VELDEN.filter(([k]) => !['naam', 'type', 'doos', 'plek', 'aantal'].includes(k) && c[k] !== '' && c[k] != null)
-    .map(([k, n]) => `<div><dt>${n}</dt><dd>${k === 'link' && /^https?:\/\//i.test(c[k]) ? `<a href="${esc(c[k])}" target="_blank" rel="noopener noreferrer">${esc(c[k])}</a>` : esc(c[k])}</dd></div>`);
+    .map(([k, n]) => `<div><dt>${n}</dt><dd>${k === 'link' && /^https?:\/\//i.test(c[k]) ? `<a href="${esc(c[k])}" target="_blank" rel="noopener noreferrer">${esc(c[k])}</a>` : esc(k === 'status' ? STATUS[c[k]] ?? c[k] : ['besteld', 'geleverd'].includes(k) ? datum(c[k]) : c[k])}</dd></div>`);
+  const ps = projectenVan(id);
+  if (ps.length) rijen.push(`<div><dt>Nodig voor</dt><dd>${ps.map(p => `<a href="#project/${esc(p.id)}">${esc(p.naam)}</a>`).join(', ')}</dd></div>`);
   return `${status()}<h2>${esc(c.naam)}</h2>${c.type ? `<p class="stil" style="font-size:21px;margin-top:4px">${esc(c.type)}</p>` : ''}
 <div class="waar">${d ? `<b><a href="#d${d.id}">${esc(doosNaam(d))}</a></b><p>${esc([c.plek, d.locatie].filter(Boolean).join(', ') || 'Deze doos heeft nog geen locatie')}</p>` : `<b>${esc(c.plek || 'Nog geen plek')}</b>`}</div>
-<div class="teller"><button data-doe="tel" data-n="-1" aria-label="Eén minder"${heeftAantal(c) && c.aantal > 0 ? '' : ' disabled'}>−</button><b>${heeftAantal(c) ? c.aantal : '?'}</b><button data-doe="tel" data-n="1" aria-label="Eén meer">+</button><span>${heeftAantal(c) ? 'op voorraad' : 'aantal niet ingevuld'}</span>${bijnaOp(c) ? '<span class="geel">Bijna op</span>' : ''}</div>
+<div class="teller"><button data-doe="tel" data-n="-1" aria-label="Eén minder"${heeftAantal(c) && c.aantal > 0 ? '' : ' disabled'}>−</button><b>${heeftAantal(c) ? c.aantal : '?'}</b><button data-doe="tel" data-n="1" aria-label="Eén meer">+</button><span>${heeftAantal(c) ? 'op voorraad' : 'aantal niet ingevuld'}</span>${bijnaOp(c) ? '<span class="geel">Bijna op</span>' : ''}${c.status === 'onderweg' ? `<button class="binnen" style="min-width:0;font-size:17px;padding:9px 18px" data-doe="binnen" data-id="${id}">Is binnen</button>` : ''}</div>
 <div class="kolommen"><div><dl>${rijen.join('')}</dl><div class="knoppen" style="margin-top:22px"><a class="knop hoofd" href="#c${id}/wijzig">Wijzigen</a><a class="knop" href="#labels/c${id}">Label printen</a><a class="knop" href="#nieuw/c${id}">Kopie maken</a><button class="weg" data-doe="verwijder">Verwijderen</button></div></div>
 <div class="qr">${qrSvg(`${SITE}#c${id}`)}<p>C${id}</p></div></div>`;
 }
@@ -123,6 +134,83 @@ function paginaD(id) {
 <div class="kolommen"><div><button class="weg" data-doe="verwijder">Doos verwijderen</button></div><div class="qr">${qrSvg(`${SITE}#d${id}`)}<p>Doos ${id}</p></div></div>`;
 }
 
+// ---------- projecten ----------
+const maken = new Map(); // hoeveel exemplaren je wilt maken, per project
+// Wat heb je nodig en wat ligt er? Een kit telt als aanwezig, want de inhoud staat niet los in de voorraad.
+function stand(r, keer) {
+  const c = comp(r.c), nodig = r.n * keer;
+  if (!c) return { c: null, nodig, tekort: nodig };
+  if (r.set || !heeftAantal(c)) return { c, nodig, tekort: r.set && c.aantal === 0 ? nodig : 0 };
+  return { c, nodig, tekort: Math.max(0, nodig - c.aantal * (r.per || 1)) };
+}
+const metEenheid = (n, r) => r.eenheid ? `${n} ${r.eenheid}` : `${n}×`;
+const winkel = r => { const t = [r.winkel, r.prijs].filter(Boolean).join(', '); return /^https?:\/\//i.test(r.link || '') ? `<a href="${esc(r.link)}" target="_blank" rel="noopener noreferrer">${esc(t || 'Bekijken')}</a>` : esc(t); };
+const uitleg = r => [r.plek, r.tip].filter(Boolean).map(esc).join('. ');
+
+function regelHeb({ r, s }) {
+  return `<li><span><span class="naam"><a href="#c${s.c.id}">${esc(r.naam)}</a></span><span class="sub">${uitleg(r)}${r.set ? `${uitleg(r) ? '. ' : ''}Zit in: ${esc(s.c.naam)}` : ''}</span></span>
+<span class="plek">${esc(plekVan(s.c))}</span><span class="eind">${onderweg(s.c)}<b>${metEenheid(s.nodig, r)}</b><span class="sub">${r.set ? 'kijk na in de set' : heeftAantal(s.c) ? `je hebt ${metEenheid(s.c.aantal * (r.per || 1), r)}` : 'aantal onbekend'}</span></span></li>`;
+}
+function regelKoop(p, { r, s }) {
+  return `<li><span><span class="naam">${esc(r.naam)}</span><span class="sub">${uitleg(r)}</span></span>
+<span>${winkel(r) || '<span class="stil">Nog geen winkel</span>'}${s.c ? `<span class="sub">Je hebt er ${s.c.aantal * (r.per || 1)}, <a href="#c${s.c.id}">bekijk je voorraad</a></span>` : ''}</span>
+<span class="eind"><b>${metEenheid(s.tekort, r)}</b>${s.c ? '' : ` <a class="knop" href="#project/${esc(p.id)}/${r.r}" aria-label="Ik heb ${esc(r.naam)} al">Heb ik</a>`}</span></li>`;
+}
+const regelLijst = l => `<ul class="regels">${l.join('')}</ul>`;
+function verdeel(p, keer) {
+  const alle = p.regels.map(r => ({ r, s: stand(r, keer) }));
+  return { heb: alle.filter(x => !x.r.optie && !x.s.tekort), koop: alle.filter(x => !x.r.optie && x.s.tekort), optie: alle.filter(x => x.r.optie) };
+}
+
+const paginaProjecten = () => !geladen && !data.projecten.length ? status() || '<p class="stil">Projecten laden…</p>' : `${status()}<h2>Projecten</h2><p>Per project zie je wat je al hebt, waar het ligt en wat je nog moet bestellen.</p>
+<ul class="lijst">${data.projecten.map(p => { const v = verdeel(p, 1); return `<li><a href="#project/${esc(p.id)}"><span><span class="naam">${esc(p.naam)}</span><span class="sub">${esc(p.kort)}</span></span><span class="plek">${v.koop.length ? `Nog ${v.koop.length} ${v.koop.length === 1 ? 'onderdeel' : 'onderdelen'} bestellen` : 'Alles aanwezig'}</span><span class="aantal">${v.heb.length} van ${v.heb.length + v.koop.length}</span></a></li>`; }).join('')}</ul>`;
+
+function paginaProject(id) {
+  const p = project(id);
+  if (!p) return geladen ? '<h2>Dit project staat er niet in</h2><p class="knoppen"><a class="knop" href="#projecten">Naar de projecten</a></p>' : status() || '<p class="stil">Project laden…</p>';
+  const keer = maken.get(id) ?? 1, { heb, koop, optie } = verdeel(p, keer);
+  return `${status()}<div class="keuze tabs" role="navigation" aria-label="Projecten">${data.projecten.map(x => `<a href="#project/${esc(x.id)}"${x === p ? ' aria-current="page"' : ''}>${esc(x.naam)}</a>`).join('')}</div><h2>${esc(p.naam)}</h2><p>${esc(p.uitleg)}</p>
+<div class="teller"><button data-doe="maken" data-n="-1" aria-label="Eén minder maken"${keer > 1 ? '' : ' disabled'}>−</button><b>${keer}</b><button data-doe="maken" data-n="1" aria-label="Eén meer maken">+</button><span>keer maken</span></div>
+<div class="groep"><h3>Uit je voorraad (${heb.length})</h3>${heb.length ? regelLijst(heb.map(regelHeb)) : '<p class="stil">Je hebt hier nog niets van.</p>'}</div>
+<div class="groep"><h3>Nog bestellen (${koop.length})</h3>${koop.length ? regelLijst(koop.map(x => regelKoop(p, x))) : '<p>Je hebt alles.</p>'}</div>
+${optie.length ? `<div class="groep"><h3>Alleen als je het wilt</h3>${regelLijst(optie.map(x => x.s.tekort ? regelKoop(p, x) : regelHeb(x)))}</div>` : ''}
+<p class="stil" style="margin-top:18px">De aantallen gelden voor dit project alleen. Maak je er meer naast elkaar, dan gebruiken ze dezelfde voorraad.</p>
+${p.beelden?.length ? `<div class="groep"><h3>${esc(p.beeldtitel)}</h3>${p.beeldtip ? `<p>${esc(p.beeldtip)}</p>` : ''}<div class="prints">${p.beelden.map(b => `<figure><figcaption>${esc(b.naam)}</figcaption><a href="${esc(b.src)}" target="_blank" rel="noopener"><img src="${esc(b.src)}" width="${+b.b}" height="${+b.h}" alt="${esc(`${b.naam} van ${p.naam}`)}" loading="lazy"></a></figure>`).join('')}</div></div>` : ''}`;
+}
+
+function formKoppel(id, regel) {
+  const p = project(id), r = p?.regels.find(x => x.r === regel);
+  if (!r) return paginaProject(id);
+  formulier = { soort: 'k', id, regel, k: '' };
+  return `<h2>${esc(r.naam)}</h2><p>Voor ${esc(p.naam)}. Ligt dit al in je voorraad? Kies het dan hieronder. Staat het er nog niet in, maak het dan nieuw aan.</p>${sleutelTip()}
+<p class="knoppen"><a class="knop" href="#nieuw/p/${esc(id)}/${regel}">Nieuw in voorraad zetten</a></p>
+<form class="formulier" data-form><label class="breed">Uit je voorraad<select name="c" required><option value="">Kies een component</option>${[...data.componenten].sort(opNaam).map(c => `<option value="${c.id}">${esc([c.naam, c.type].filter(Boolean).join(', '))}</option>`).join('')}</select></label>
+<label class="breed"><span><input type="checkbox" name="set" value="1" style="display:inline;width:auto;min-height:0;margin:0 8px 0 0">Het is een kit waar dit in zit</span></label>${formulierSlot(`#project/${esc(id)}`, 'Koppelen')}`;
+}
+
+// ---------- besteld ----------
+function paginaBesteld() {
+  const groep = (st, titel, leeg, tip = '') => {
+    const cs = data.componenten.filter(c => c.status === st).sort((a, b) => (b.geleverd || b.besteld || '').localeCompare(a.geleverd || a.besteld || '') || opNaam(a, b));
+    if (!cs.length && !leeg) return '';
+    return `<div class="groep"><h3>${titel} (${cs.length})</h3>${cs.length ? tip : ''}${cs.length ? regelLijst(cs.map(c => `<li><span><span class="naam"><a href="#c${c.id}">${esc(c.naam)}</a></span><span class="sub">${esc([c.leverancier, c.prijs].filter(Boolean).join(', '))}</span></span>
+<span>${c.geleverd ? `Geleverd ${esc(datum(c.geleverd))}` : c.verwacht ? `Verwacht ${esc(c.verwacht)}` : ''}${c.besteld ? `<span class="sub">Besteld ${esc(datum(c.besteld))}</span>` : ''}</span>
+<span class="eind">${heeftAantal(c) ? `<b>${c.aantal}×</b> ` : ''}${st === 'binnen' ? '' : `<button data-doe="binnen" data-id="${c.id}" aria-label="${esc(c.naam)} is binnen">Is binnen</button>`}</span></li>`)) : `<p class="stil">${leeg}</p>`}</div>`;
+  };
+  if (!geladen && !data.componenten.length) return status() || '<p class="stil">Voorraad laden…</p>';
+  return `${status()}<div class="balk"><h2>Bestelde onderdelen</h2><a class="knop hoofd" href="#nieuw/b">Bestelling toevoegen</a></div>${sleutelTip()}
+${groep('onderweg', 'Onderweg', 'Er is niets onderweg.')}${groep('nakijken', 'Nog nakijken', '', '<p>Hiervan is niet bekend of het al binnen is.</p>')}${groep('binnen', 'Binnen', 'Nog niets op binnen gezet.')}`;
+}
+async function binnen(b) {
+  const id = +b.dataset.id, d0 = new Date(), dag = [d0.getFullYear(), d0.getMonth() + 1, d0.getDate()].map(x => String(x).padStart(2, '0')).join('-');
+  b.disabled = true;
+  try {
+    await opslaan(`${comp(id).naam} is binnen`, d => { const c = d.componenten.find(c => c.id === id); if (c) Object.assign(c, { status: 'binnen', geleverd: c.geleverd || dag, gewijzigd: nu() }); });
+    meld('Op binnen gezet');
+    if (!formulier) toon();
+  } catch (e) { b.disabled = false; meld(e.message, true); }
+}
+
 const paginaDozen = () => `${status()}<div class="balk"><h2>${data.dozen.length} ${data.dozen.length === 1 ? 'doos' : 'dozen'}</h2><a class="knop hoofd" href="#nieuwe-doos">Dozen toevoegen</a></div>${sleutelTip()}
 ${data.dozen.length ? lijst([...data.dozen].sort((a, b) => a.id - b.id).map(rijD)) : '<p>Er zijn nog geen dozen. Elke doos die je toevoegt krijgt vanzelf een nummer.</p>'}`;
 
@@ -133,15 +221,19 @@ const formulierSlot = (terug, knop) => `<p class="fout breed" id="formfout" role
 function formC(id, van) {
   if (id && !comp(id)) return weg('Component', id);
   if (van && !geladen) return status() || '<p class="stil">Voorraad laden…</p>';
-  const bron = id ? comp(id) : van?.[0] === 'c' ? { ...comp(+van.slice(1)), aantal: '' } : { doos: van ? +van.slice(1) : '' };
-  formulier = { soort: 'c', id, oud: Object.fromEntries(VELDEN.map(([k]) => [k, id ? bron[k] ?? '' : ''])), k: crypto.randomUUID() };
+  const pr = van?.[0] === 'p' ? van.split('/') : null, regel = pr && project(pr[1])?.regels.find(r => r.r === +pr[2]);
+  const bron = id ? comp(id) : regel ? { naam: regel.naam, aantal: regel.n, leverancier: regel.winkel, prijs: regel.prijs, link: regel.link, doos: '' }
+    : van === 'b' ? { status: 'onderweg', doos: '' }
+    : van?.[0] === 'c' ? { ...comp(+van.slice(1)), aantal: '', status: '', besteld: '', verwacht: '', geleverd: '' } : { doos: van?.[0] === 'd' ? +van.slice(1) : '' };
+  formulier = { regel: regel ? [pr[1], regel.r] : null, soort: 'c', id, oud: Object.fromEntries(VELDEN.map(([k]) => [k, id ? bron[k] ?? '' : ''])), k: crypto.randomUUID() };
   return `<h2>${id ? `${esc(bron.naam)} wijzigen` : 'Component toevoegen'}</h2>${sleutelTip()}<form class="formulier" data-form>${VELDEN.map(([k, n, soort, uitleg]) => {
     const w = esc(bron[k]), kop = `${n}${uitleg ? `<small>${uitleg}</small>` : ''}`;
     if (soort === 'doos') return `<label>${kop}<small>Elke doos heeft een eigen nummer en locatie</small><select name="doos"><option value="">Niet in een doos</option>${[...data.dozen].sort((a, b) => a.id - b.id).map(d => `<option value="${d.id}"${d.id === bron.doos ? ' selected' : ''}>${esc([doosNaam(d), d.locatie].filter(Boolean).join(', '))}</option>`).join('')}</select></label>`;
+    if (soort === 'status') return `<label>${kop}<select name="status"><option value="">Niet bijhouden</option>${Object.entries(STATUS).map(([x, t]) => `<option value="${x}"${x === bron.status ? ' selected' : ''}>${t}</option>`).join('')}</select></label>`;
     if (soort === 'lang') return `<label class="breed">${kop}<textarea name="${k}">${w}</textarea></label>`;
-    const extra = { verplicht: 'required', getal: 'type="number" inputmode="numeric" min="0" step="1"', url: 'type="url" placeholder="https://"', lijst: `list="l-${k}"` }[soort] ?? '';
+    const extra = { verplicht: 'required', getal: 'type="number" inputmode="numeric" min="0" step="1"', datum: 'type="date"', url: 'type="url" placeholder="https://"', lijst: `list="l-${k}"` }[soort] ?? '';
     return `<label${k === 'naam' ? ' class="breed"' : ''}>${kop}<input name="${k}" value="${w}" autocomplete="off" ${extra}></label>${soort === 'lijst' ? datalijst(k) : ''}`;
-  }).join('')}${formulierSlot(id ? `#c${id}` : van ? `#${van}` : '#', 'Opslaan')}`;
+  }).join('')}${formulierSlot(id ? `#c${id}` : regel ? `#project/${esc(pr[1])}` : van === 'b' ? '#besteld' : van ? `#${van}` : '#', 'Opslaan')}`;
 }
 
 function formD(id) {
@@ -224,18 +316,19 @@ async function neemSleutel(s) {
 function leesRoute() {
   const h = decodeURIComponent(location.hash.slice(1)); let m;
   if ((m = h.match(/^([cd])(\d+)(\/wijzig)?$/i))) return { naam: m[1].toLowerCase() + (m[3] ? '-form' : ''), id: +m[2] };
-  if ((m = h.match(/^nieuw(?:\/([cd]\d+))?$/))) return { naam: 'c-form', van: m[1] };
+  if ((m = h.match(/^nieuw(?:\/([cd]\d+|b|p\/[\w-]+\/\d+))?$/))) return { naam: 'c-form', van: m[1] };
   if (h === 'nieuwe-doos') return { naam: 'd-form' };
   if ((m = h.match(/^labels(?:\/([cd]\d+))?$/))) return { naam: 'labels', van: m[1] };
-  return { naam: ['dozen', 'instellingen'].includes(h) ? h : '' };
+  if ((m = h.match(/^project\/([\w-]+)(?:\/(\d+))?$/))) return { naam: m[2] ? 'koppel' : 'project', id: m[1], regel: +m[2] };
+  return { naam: ['dozen', 'projecten', 'besteld', 'instellingen'].includes(h) ? h : '' };
 }
 function toon() {
   formulier = null;
-  const { naam, id, van } = route;
+  const { naam, id, van, regel } = route;
   document.body.classList.toggle('binnen', naam !== '');
   document.body.classList.remove('zoekt');
-  inhoud.innerHTML = { '': overzicht, c: () => paginaC(id), d: () => paginaD(id), 'c-form': () => formC(id, van), 'd-form': () => formD(id), dozen: paginaDozen, labels: paginaLabels, instellingen: paginaInst }[naam]();
-  const nav = { '': '', c: '', 'c-form': '', d: 'dozen', 'd-form': 'dozen' }[naam] ?? naam;
+  inhoud.innerHTML = { '': overzicht, c: () => paginaC(id), d: () => paginaD(id), 'c-form': () => formC(id, van), 'd-form': () => formD(id), projecten: paginaProjecten, project: () => paginaProject(id), koppel: () => formKoppel(id, regel), besteld: paginaBesteld, dozen: paginaDozen, labels: paginaLabels, instellingen: paginaInst }[naam]();
+  const nav = { '': '', c: '', 'c-form': '', d: 'dozen', 'd-form': 'dozen', project: 'projecten', koppel: 'projecten' }[naam] ?? naam;
   for (const a of document.querySelectorAll('nav a')) a.dataset.nav === nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
   const h = inhoud.querySelector('h2')?.textContent;
   document.title = naam && h ? `${h} | Voorraad` : 'Voorraad';
@@ -275,8 +368,15 @@ async function opslaan(bericht, wijzig) {
 const nu = () => new Date().toISOString();
 
 async function verstuur(f) {
-  const { soort, id, oud, k } = formulier, w = Object.fromEntries(new FormData(f));
+  const { soort, id, oud, k, regel } = formulier, w = Object.fromEntries(new FormData(f));
   for (const x in w) w[x] = w[x].trim();
+  if (soort === 'k') {
+    await opslaan(`${comp(+w.c).naam} gekoppeld aan ${project(id).naam}`, d => {
+      const r = d.projecten.find(p => p.id === id)?.regels.find(r => r.r === regel);
+      if (r) { r.c = +w.c; if (w.set) r.set = true; else delete r.set; delete r.per; }
+    });
+    return `#project/${id}`;
+  }
   if (soort === 'c') for (const g of ['aantal', 'minimum', 'doos']) w[g] = w[g] === '' ? '' : Number(w[g]);
   const anders = Object.fromEntries(Object.entries(w).filter(([x, v]) => x !== 'hoeveel' && v !== oud[x]));
   if (soort === 'c') {
@@ -292,9 +392,11 @@ async function verstuur(f) {
       if (al) return al.id;
       const c = { id: d.volgendeC++, k, ...w, gewijzigd: nu() };
       d.componenten.push(c);
+      const r = regel && d.projecten.find(p => p.id === regel[0])?.regels.find(r => r.r === regel[1]);
+      if (r) { r.c = c.id; delete r.set; delete r.per; }
       return c.id;
     });
-    return `#c${nr}`;
+    return regel ? `#project/${regel[0]}` : `#c${nr}`;
   }
   const n = id ? 1 : Number(w.hoeveel); delete w.hoeveel;
   const nr = await opslaan(id ? `Doos ${id} gewijzigd` : `${n} ${n === 1 ? 'doos' : 'dozen'} toegevoegd`, d => {
@@ -364,6 +466,8 @@ const doe = {
   alleenop: () => { alleenOp = !alleenOp; toon(); },
   tel: b => tel(route.id, +b.dataset.n),
   verwijder,
+  binnen,
+  maken: b => { maken.set(route.id, Math.max(1, (maken.get(route.id) ?? 1) + +b.dataset.n)); toon(); inhoud.querySelector(`[data-doe=maken][data-n="${b.dataset.n}"]`)?.focus(); },
   label: b => { const k = b.dataset.k, n = Math.min(99, Math.max(0, (kies.get(k) ?? 0) + +b.dataset.n)); n ? kies.set(k, n) : kies.delete(k); b.parentNode.querySelector('output').textContent = n; toonStrook(); },
   kiesalles: () => { for (const [k] of labelRijen()) if (!kies.has(k)) kies.set(k, 1); $('#labellijst').innerHTML = labelLijst(); toonStrook(); },
   kiesniets: () => { kies.clear(); $('#labellijst').innerHTML = labelLijst(); toonStrook(); },
