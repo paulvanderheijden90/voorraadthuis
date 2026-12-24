@@ -15,6 +15,8 @@ Een nieuwe repo met een bestellijst krijgt een eigen tab bij Projecten:
    - `per`: hoeveel stuks er in 1 zakje zitten, als de voorraad per zakje telt. `set: true`: het zit in een kit. `optie: true`: niet verplicht.
 3. Zet de afbeelding van de printplaat (voorkant en achterkant, 1400 px breed) op `main` in `projecten/`, en noem hem bij `beelden` met `naam`, `src`, `b` en `h`. Is er geen print, gebruik dan het aansluitschema.
 
+Alleen elektronica: laat schroeven, tie-wraps, tape, plexiglas en ander klein materiaal weg.
+
 Kits blijven kits: een set is 1 component en wordt niet uitgesplitst.
 
 ## Testen
