@@ -735,7 +735,7 @@
    "id": "lichtkrant-klein",
    "naam": "Lichtkrant Klein",
    "kort": "MAX7219-modules op een ESP32-C3",
-   "uitleg": "Kleine lichtkrant met 3 MAX7219-modules, een relais, een lichtsensor en 2 leds. Print v3, 100 × 72 mm.",
+   "uitleg": "Kleine lichtkrant met 3 MAX7219-modules, een relais, een lichtsensor en 2 leds. Print v1.0, 100 × 72 mm.",
    "beeldtitel": "De printplaat",
    "regels": [
     {
@@ -860,7 +860,7 @@
      "r": 16
     },
     {
-     "naam": "Printplaat v3",
+     "naam": "Printplaat v1.0",
      "n": 1,
      "plek": "",
      "c": "",
@@ -905,6 +905,23 @@
      "link": "https://www.tinytronics.nl/en/components/leds/leds/yellow-led-3mm-diffused",
      "tip": "Misschien zitten ze in je elektronica-set",
      "r": 21
+    },
+    {
+     "naam": "OLED-scherm 1,3 inch (SH1106), 4 pinnen",
+     "n": 1,
+     "plek": "SCHERM",
+     "c": "",
+     "optie": true,
+     "tip": "Kijk naar de volgorde van de pinnen op het scherm",
+     "r": 22
+    },
+    {
+     "naam": "Female header 4 pins",
+     "n": 1,
+     "plek": "SCHERM, als het scherm direct op de print komt",
+     "c": "",
+     "optie": true,
+     "r": 23
     }
    ],
    "beelden": [
@@ -912,13 +929,13 @@
      "naam": "Voorkant",
      "src": "projecten/klein-voor.png",
      "b": 1400,
-     "h": 977
+     "h": 1013
     },
     {
      "naam": "Achterkant",
      "src": "projecten/klein-achter.png",
      "b": 1400,
-     "h": 996
+     "h": 1013
     }
    ]
   },
@@ -926,7 +943,7 @@
    "id": "lichtkrant-groot",
    "naam": "Lichtkrant Groot",
    "kort": "Ledprints TS-A20666 op een ESP32-C3",
-   "uitleg": "Grote lichtkrant met 4 ledprints, een relais, een lichtsensor en 2 leds. Print v1, 112 × 72 mm.",
+   "uitleg": "Grote lichtkrant met 4 ledprints, een relais, een lichtsensor en 2 leds. Print v1.0, 112 × 72 mm.",
    "beeldtitel": "De printplaat",
    "regels": [
     {
@@ -1073,7 +1090,7 @@
      "r": 19
     },
     {
-     "naam": "Printplaat v1",
+     "naam": "Printplaat v1.0",
      "n": 1,
      "plek": "",
      "c": "",
@@ -1123,12 +1140,30 @@
     {
      "naam": "OLED-scherm 0,96 inch (SSD1306)",
      "n": 1,
-     "plek": "OLED EXTERN",
+     "plek": "SCHERM",
      "c": "",
      "optie": true,
      "winkel": "TinyTronics",
      "link": "https://www.tinytronics.nl/nl/displays/oled/0.96-inch-oled-display-128*64-pixels-wit-i2c",
-     "r": 26
+     "r": 26,
+     "tip": "In plaats van 1,3 inch. Zet dan SCHERM_EXTERN op 2"
+    },
+    {
+     "naam": "OLED-scherm 1,3 inch (SH1106), 4 pinnen",
+     "n": 1,
+     "plek": "SCHERM",
+     "c": "",
+     "optie": true,
+     "tip": "Kijk naar de volgorde van de pinnen op het scherm",
+     "r": 27
+    },
+    {
+     "naam": "Female header 4 pins",
+     "n": 1,
+     "plek": "SCHERM, als het scherm direct op de print komt",
+     "c": "",
+     "optie": true,
+     "r": 28
     }
    ],
    "beelden": [
@@ -1136,13 +1171,13 @@
      "naam": "Voorkant",
      "src": "projecten/groot-voor.png",
      "b": 1400,
-     "h": 882
+     "h": 905
     },
     {
      "naam": "Achterkant",
      "src": "projecten/groot-achter.png",
      "b": 1400,
-     "h": 900
+     "h": 905
     }
    ]
   },
@@ -1150,7 +1185,7 @@
    "id": "spreker",
    "naam": "Spreker",
    "kort": "Leest meldingen voor over 4 speakers",
-   "uitleg": "Spreker met een ESP32-C3, een PCM5102-geluidsmodule en een 12 V-versterker. Print v4, 103,5 × 60 mm.",
+   "uitleg": "Spreker met een ESP32-C3, een PCM5102-geluidsmodule en een 12 V-versterker. Print v1.0, 103,5 × 60 mm.",
    "beeldtitel": "De printplaat",
    "regels": [
     {
@@ -1276,7 +1311,7 @@
      "r": 16
     },
     {
-     "naam": "Printplaat v4",
+     "naam": "Printplaat v1.0",
      "n": 1,
      "plek": "",
      "c": "",
@@ -1468,12 +1503,30 @@
     {
      "naam": "OLED-scherm 0,96 inch (SSD1306)",
      "n": 1,
-     "plek": "",
+     "plek": "SCHERM",
      "c": "",
      "optie": true,
      "winkel": "TinyTronics",
      "link": "https://www.tinytronics.nl/nl/displays/oled/0.96-inch-oled-display-128*64-pixels-wit-i2c",
-     "r": 42
+     "r": 42,
+     "tip": "In plaats van 1,3 inch. Zet dan SCHERM_EXTERN op 2"
+    },
+    {
+     "naam": "OLED-scherm 1,3 inch (SH1106), 4 pinnen",
+     "n": 1,
+     "plek": "SCHERM",
+     "c": "",
+     "optie": true,
+     "tip": "Kijk naar de volgorde van de pinnen op het scherm",
+     "r": 43
+    },
+    {
+     "naam": "Female header 4 pins",
+     "n": 1,
+     "plek": "SCHERM, als het scherm direct op de print komt",
+     "c": "",
+     "optie": true,
+     "r": 44
     }
    ],
    "beelden": [
@@ -1481,13 +1534,13 @@
      "naam": "Voorkant",
      "src": "projecten/spreker-voor.png",
      "b": 1400,
-     "h": 807
+     "h": 818
     },
     {
      "naam": "Achterkant",
      "src": "projecten/spreker-achter.png",
      "b": 1400,
-     "h": 829
+     "h": 818
     }
    ]
   },
