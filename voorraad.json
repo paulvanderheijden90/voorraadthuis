@@ -1,6 +1,6 @@
 {
  "versie": 1,
- "volgendeC": 33,
+ "volgendeC": 34,
  "volgendeD": 1,
  "componenten": [
   {
@@ -610,6 +610,25 @@
    "omschrijving": "680pcs 2.54mm pitch, behuizingen met male en female krimpcontacten (pins), pin headers.",
    "notitie": "Geleverd op 17 dec 2026.",
    "gewijzigd": "2026-12-24T08:18:59.000Z"
+  },
+  {
+   "id": 33,
+   "k": "ac2f5e45-2a35-420b-9b7c-a2870de4f536",
+   "naam": "Pro Micro USB-C (Arduino-compatibel)",
+   "type": "ATmega32U4, 5 V, 16 MHz",
+   "categorie": "Microcontroller",
+   "doos": "",
+   "plek": "",
+   "aantal": 3,
+   "minimum": "",
+   "leverancier": "Amazon.nl",
+   "bestelnummer": "",
+   "fabrikant": "AYWHP",
+   "prijs": "",
+   "link": "",
+   "omschrijving": "Pro Micro Development Board, Type-C, kan zich als USB-toetsenbord of muis voordoen. Verpakt per 3. Pinnen zitten er los bij, nog solderen.",
+   "notitie": "Gekocht op 29 nov 2026.",
+   "gewijzigd": "2026-12-24T08:19:34.000Z"
   }
  ],
  "dozen": []
