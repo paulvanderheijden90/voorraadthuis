@@ -628,7 +628,7 @@
    "type": "Electronics Component Basic Starter",
    "categorie": "Kit",
    "doos": "",
-   "plek": "",
+   "plek": "Thuis",
    "aantal": 1,
    "minimum": "",
    "leverancier": "Amazon.nl",
@@ -638,7 +638,7 @@
    "link": "",
    "omschrijving": "Starterkit van ZHIWANGXIN. Inhoud volgens het etiket op de doos:\n1× voedingsmodule (Power Supply Module)\n1× breadboard, 830 punten\n1× set van 65 jumperdraden\n140× breadboarddraad (Solderless Jumper Wire)\n20× Dupont-draad female-male\n2× pinheader 40 pins\n1× potmeter (Precision Potentiometer)\n2× LDR lichtsensor (Photoresistor)\n1× thermistor\n5× diode 1N4007\n5× transistor PN2222 (NPN)\n1× optocoupler 4N35\n1× schuifregister 74HC595\n1× actieve buzzer\n1× passieve buzzer\n10× drukknop klein\n10× keramische condensator 22 pF\n10× keramische condensator 100 nF (104)\n5× elco 10 µF 50 V\n5× elco 100 µF 50 V\n10× led wit\n10× led geel\n10× led blauw\n10× led groen\n10× led rood\n1× RGB-led\n10× weerstand 10 Ω\n10× weerstand 100 Ω\n10× weerstand 220 Ω\n10× weerstand 330 Ω\n10× weerstand 1 kΩ\n10× weerstand 2 kΩ\n10× weerstand 5,1 kΩ\n10× weerstand 10 kΩ\n10× weerstand 100 kΩ\n10× weerstand 1 MΩ",
    "notitie": "",
-   "gewijzigd": "2026-12-25T16:18:59.000Z",
+   "gewijzigd": "2026-12-25T16:20:03.000Z",
    "status": "binnen",
    "geleverd": "2026-12-17"
   },
